@@ -163,3 +163,4 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media print{header.top,.band,.tools{display:none}}
 h1[tabindex="-1"]:focus,#main[tabindex="-1"]:focus{outline:none}
+h2[id]{scroll-margin-top:96px} h2[id]:focus{outline:none}

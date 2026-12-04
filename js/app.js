@@ -426,9 +426,10 @@ function vAbout() {
 }
 
 // ---------- router ----------
-function route() { const h = decodeURIComponent((location.hash || '#today').slice(1)); const [sec, sub] = h.split('/'); return { sec: TABS.some((t) => t[0] === sec) ? sec : 'today', sub }; }
+const ALIAS = { live: 'today', changed: 'drops' };
+function route() { const h = decodeURIComponent((location.hash || '#today').slice(1)); const [sec, sub] = h.split('/'); if (TABS.some((t) => t[0] === sec)) return { sec, sub }; return { sec: ALIAS[sec] || 'today', sub: undefined, anchor: ALIAS[sec] ? sec : null }; }
 function render(focus) {
-  const { sec, sub } = route(); nav(sec);
+  const { sec, sub, anchor } = route(); nav(sec);
   const s2 = sec === 'market' ? (SUBS.market.some((x) => x[0] === sub) ? sub : 'news') : sec === 'infra' ? (SUBS.infra.some((x) => x[0] === sub) ? sub : 'capex') : null;
   const html = { today: vToday, models: vModels, drops: vDrops, providers: vProviders, map: vMap, trends: vTrends, opportunities: vOpps, market: () => vMarket(s2), infra: () => vInfra(s2), playbook: vPlaybook, api: vApi, about: vAbout }[sec]();
   const v = view(); v.innerHTML = `<div class="view">${html}</div>`;
@@ -436,6 +437,7 @@ function render(focus) {
   if (sec === 'models') wireModels(); if (sec === 'drops') wireDrops(); if (sec === 'providers') wireProviders();
   if (sec === 'market' && s2 === 'pricing') $$('[data-min]').forEach((b) => b.addEventListener('click', () => { ui.spread.min = +b.dataset.min; render(); $(`[data-min="${ui.spread.min}"]`)?.focus(); }));
   if (focus) { const h1 = v.querySelector('h1:not(.sr)') || $('#main'); h1.setAttribute('tabindex', '-1'); h1.focus({ preventScroll: true }); window.scrollTo(0, 0); }
+  if (anchor) setTimeout(() => { const a = document.getElementById(anchor); if (a) { a.setAttribute('tabindex', '-1'); a.focus({ preventScroll: true }); a.scrollIntoView({ block: 'start' }); } }, 60);
 }
 document.addEventListener('click', (e) => {
   const m = e.target.closest('[data-model]'); if (m) { if ($('#dlg').open) $('#dlg').close(); openModel(m.dataset.model); return; }

@@ -1,4 +1,5 @@
 name: crawl
+# Refreshes data/ and api/ daily. hardware.json, datacenters.json and sovereign.json are built on the box and committed.
 on:
   schedule:
     - cron: '17 13 * * *'   # daily, 13:17 UTC (5:17 AM PT)

@@ -1,0 +1,72 @@
+{
+"source": "OpenRouter_Provider_Playbook.md by David T Phung (Dec 2026)",
+"tiers": [
+{
+"tier": "Launch",
+"who": "Newly onboarded",
+"entry": "Passes baseline tests, `is_ready`, payment set up (CONFIRMED requirements)",
+"gets": "Onboarding checklist, first scorecard after 100+ requests",
+"graduation": "14 days at 95%+ uptime (band CONFIRMED, 14 days EXAMPLE), Auto Exacto \"Good\" on at least one tool-calling model"
+},
+{
+"tier": "Grow",
+"who": "Live, small share",
+"entry": "Out of Launch",
+"gets": "Monthly scorecard, supply gap list, shared office hours, enablement docs",
+"graduation": "Inside the competitive edge on 2+ models for 4 weeks (EXAMPLE), revenue threshold GAP"
+},
+{
+"tier": "Scale",
+"who": "Meaningful share on crowded models",
+"entry": "Out of Grow",
+"gets": "Weekly scorecard, launch slots on model drops, eligible for co-marketing and incentive pool",
+"graduation": "Revenue and paid-token threshold GAP, error rate at or below model median 8 of 12 weeks (EXAMPLE)"
+},
+{
+"tier": "Graduate",
+"who": "Ready for a dedicated Partner Development Manager",
+"entry": "Meets Scale exit for a full quarter",
+"gets": "Handoff with history, scorecard trend and open asks",
+"graduation": "n/a"
+}
+],
+"tier_rules": "Two rules keep tiers honest. Tiers change what help a provider gets, never how the router treats them. And demotion is automatic when a provider sits in degraded uptime for two straight weeks (EXAMPLE rule).",
+"incentive_principle": "Principle: pay for lower Routing Cost, not for traffic. The router is the referee. Incentives that bend it would undercut the reason customers trust it.",
+"incentives": [
+"**Day-0 launch slot.** Providers that ship a new open-weight model within a set window (EXAMPLE: 72 hours) and pass baseline tests get listed in OpenRouter's launch post and model page announcement. Cost to OpenRouter: marketing attention only. It shortens time to supply, which customers feel.",
+"**Funded launch discount.** A provider can set `discount_to_user` for a fixed window on a new model. Because effective price drops, the router routes more to it, so the provider buys trial with its own margin. Guardrails: provider-funded, time-boxed (EXAMPLE: 14 days), suspended if error rate rises above the model median. OpenRouter matching funds only for Scale tier, with spend capped and measured with Finance.",
+"**Most-improved bonus.** Quarterly recognition and co-marketing for the largest drop in Routing Cost on a top-50 model. This rewards the behavior the router already pays for, which compounds.",
+"**Supply gap bounty.** A marketing package (launch post, developer newsletter mention) for the first two providers to add a ranked open-weight model that has one endpoint. Ties directly to the 88 single-endpoint open-weight models (PULLED).",
+"**Cache readiness credit.** Enablement and placement in a \"warm cache\" guide for providers that publish cache read prices and keep hit rates high. 1,112 of 1,320 endpoints already list a cache read price (PULLED); the work is raising hit rates, which is GAP internally."
+],
+"not_to_do": "What not to do: no paid placement in default routing, no rebates tied to raw token volume (that brings back the race to the bottom), no incentive that keeps traffic on an endpoint the breaker has paused.\n",
+"marketing": [
+"**Launch kit** for every model drop: endpoint checklist, test prompts, a template post, and a shared launch calendar with Provider Operations.",
+"**Monthly provider insights report:** what models demand is shifting to (from rankings), supply gaps, speed leaders per model. Public version for developers, private version per provider.",
+"**Speed and reliability spotlights:** build on the rankings \"Fastest models\" list, which already names the provider. Add a \"most reliable on model X\" view if internal data supports it (GAP).",
+"**Changelog for providers:** one place for routing changes, metric definitions and outages, so providers hear it from OpenRouter first."
+],
+"scenarios": [
+{
+"title": "Scenario 1: new open-weight model drop day",
+"body": "Evidence (PULLED): GLM 5.4 (open-weight) was created on OpenRouter on Dec 1, 2026 and had 7 provider endpoints by Dec 3: BaseTen, Crusoe, Friendli, Inferact vLLM, Modal, PrimeIntellect and Z.AI. Amazon Ergo 1.0 (Dec 1) had 10 endpoints across 8 providers. Rankings list both as new this week, with Amazon Ergo at 866B tokens and GLM 5.4 at 356B. CONFIRMED.\n\nPlan:\n- Hour 0: launch board flags the model. Send the launch kit to Grow and Scale providers that serve the same architecture.\n- Day 0 to 3: track endpoints live, baseline test pass rate, and TTFT and throughput against the lab's own endpoint.\n- Day 3 to 21: Auto Exacto benchmark baseline is still forming (CONFIRMED mechanics). Coach providers below median before the window closes.\n- Day 30 review: share by provider, who stayed inside the competitive edge, who to graduate.\n\nEXAMPLE DATA: if a model gets 5 endpoints on day 1 and 12 by day 30, the program metric is days to the fifth endpoint. Target and baseline: GAP."
+},
+{
+"title": "Scenario 2: provider losing share on error rate",
+"body": "Evidence (PULLED): on GLM 5.3 Flash, 4 of 37 endpoints showed 1-day uptime below 95% on Dec 3 (86.3% to 94.4%). I do not name them here; the pattern matters, not the provider.\n\nEXAMPLE DATA: Provider N lists 30% below the peer median. Its error rate rises from 0.5% to 4%; peers sit at 0.5%. Using the docs' illustrative 8x penalty, its adjusted price is 0.70 \u00d7 (1 + 0.04 \u00d7 8) = 0.92 against peers at 1.00 \u00d7 (1 + 0.005 \u00d7 8) = 1.04. On that one input it still looks cheaper. But an error rate eight times the peer rate is likely \"far worse than peers,\" which trips the breaker and pauses traffic, and the failed attempts add wait time on top. The real penalty weight and breaker threshold are GAP.\n\nWhat I would do: send the scorecard the same day with error codes by type (which ones count, per the docs), ask for early 429s instead of queueing, check for one abusive account (the docs let providers file abuse reports), and agree on a fix date. Share comes back within minutes of recovery because recent minutes count most."
+},
+{
+"title": "Scenario 3: cheap provider gaming price",
+"body": "Evidence (PULLED): the cocktail pattern exists on 1 of 55 endpoints for DeepSeek V4.1 Flash 1017.\n\nEXAMPLE DATA: a request with 20K input tokens (60% cached) and 1.5K output tokens.\n- Provider A: input $0.05/M, cached input $0.05/M (no cache discount), output $2.40/M. Effective cost = 8K \u00d7 0.05 + 12K \u00d7 0.05 + 1.5K \u00d7 2.40, all per million = $0.0046.\n- Provider B: input $0.18/M, cached $0.006/M, output $0.80/M. Effective cost = $0.0027.\n\nOld router (input price only): A wins. New router (effective price): B is about 41% cheaper per request and wins. The program message to A: your list price is no longer your price. Fix cache pricing or output price, or lose share."
+},
+{
+"title": "Scenario 4: caching-heavy provider",
+"body": "EXAMPLE DATA: Provider C lists the same input price as peers but holds a 70% cache hit rate against a 40% peer average on an agent-heavy model. Effective price falls with no list price change. Recommend C for the agent workloads in rankings (Claude Code, Hermes Agent, OpenHands appear in top apps, CONFIRMED) and feature it in the warm cache guide. Real hit rates: GAP."
+}
+],
+"plan_30_60_90": [
+"**Days 1 to 30: learn and measure.** Read every provider's scorecard inputs. Build the supply gap board and launch board from public and internal data. Interview 10 providers across labs, inference clouds and GPU or ASIC platforms. Agree tier definitions and thresholds with Provider Operations and Finance.",
+"**Days 31 to 60: ship the program.** Send the first monthly scorecards. Run the launch kit on every model drop. Pilot two incentives (Day-0 launch slot, supply gap bounty) with a matched control set.",
+"**Days 61 to 90: prove it and scale.** Report with Finance: incremental paid tokens and revenue per incentive dollar, time to fifth endpoint on new models, share of single-endpoint open models. Graduate the first providers to dedicated Partner Development Managers. Cut what did not move numbers."
+]
+}

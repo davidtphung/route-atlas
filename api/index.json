@@ -1,0 +1,15 @@
+{
+ "name": "route.davidtphung.com static API",
+ "pulled_at": "2026-12-04T09:10:47Z",
+ "base": "https://route.davidtphung.com/api/",
+ "endpoints": {
+  "models": "/api/models.json",
+  "providers": "/api/providers.json",
+  "briefing": "/api/briefing.json",
+  "snapshot-latest": "/api/snapshot-latest.json",
+  "trends": "/api/trends.json",
+  "hardware": "/api/hardware.json"
+ },
+ "upstream": "https://openrouter.ai/docs/api-reference/overview",
+ "license": "Data derived from OpenRouter public API. Check OpenRouter terms before reuse."
+}

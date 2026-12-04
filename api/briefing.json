@@ -1,47 +1,404 @@
 {
   "schema": 1,
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T09:00:00Z",
-  "generated_by": "seed written by Grok Bot for David T Phung from sources fetched 2026-12-04; a daily routine replaces this file",
+  "generated_at": "2026-12-04T14:18:04Z",
+  "generated_by": "ROUTE daily AI market briefing routine (Grok Bot for David T Phung)",
   "signals": [
-    {"title": "Baseten raises $3B Series G at a $30B valuation", "summary": "Led by Sands Capital and Altimeter, across tranches at $26B and $30B. Baseten says ARR tripled since its last raise and it will expand its inference platform and compute footprint. Baseten is a live provider on OpenRouter (GLM 5.4 endpoint).", "source_url": "https://www.baseten.co/blog/announcing-our-series-g/", "source_name": "Baseten", "date": "2026-12-03", "category": "market"},
-    {"title": "MiniMax M4: 2.74T total, 66B active, 1M context, weights to follow", "summary": "API price $0.80 in, $3.10 out, $0.05 cached input per million tokens. Weights not public yet, no date given. On OpenRouter it has one provider (MiniMax) as of this snapshot.", "source_url": "https://www.minimax.io/blog/m4", "source_name": "MiniMax", "date": "2026-12-03", "category": "model"},
-    {"title": "Amazon ships Ergo, its first open-weight model", "summary": "1.1T parameters, built for long-horizon agent and coding work. On OpenRouter it launched Dec 1 and had 10 endpoints across 8 providers in this snapshot.", "source_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/", "source_name": "TechCrunch", "date": "2026-12-01", "category": "model"},
-    {"title": "Qwen4-35B-A3B opens under Apache 2.0", "summary": "35B MoE with 3B active and a native 1,048,576 token context. Top trending model on Hugging Face today and not yet listed on OpenRouter in this snapshot.", "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B", "source_name": "Hugging Face", "date": "2026-12-03", "category": "model"},
-    {"title": "Google releases MedGemma 2 (26B MoE and E4B)", "summary": "Open health models built on Gemma 4 with native medical tool calling and grounding.", "source_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/", "source_name": "Google Research", "date": "2026-12-03", "category": "model"},
-    {"title": "Ai2 releases Molmo 3 (4B and 8B) with open data and code", "summary": "Vision-language models for 3D grounding and spatial reasoning, weights, data and training code released.", "source_url": "https://allenai.org/blog/molmo3", "source_name": "Ai2", "date": "2026-12-03", "category": "model"},
-    {"title": "AWS Trainium3SR pairs Trainium3 prefill with an SRAM decode chip", "summary": "Amazon reports Ergo at up to 2,200 output tokens per second on Trainium3 plus Trainium3SR. Limited preview. Trainium4 targeted for the second half of 2027.", "source_url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip", "source_name": "Amazon", "date": "2026-12-01", "category": "hardware"},
-    {"title": "Vera Rubin NVL72 instances are generally available on EC2", "summary": "P7-VeraRubin UltraServers (72 Rubin GPUs per NVLink domain) and P7-Rubin instances, available through EC2 Capacity Blocks for ML.", "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/", "source_name": "AWS", "date": "2026-12-01", "category": "hardware"},
-    {"title": "Cerebras runs disaggregated inference in production", "summary": "AMD Instinct GPUs do prefill and CS-3 systems do decode. Cerebras reports 5x throughput per megawatt against a CS-3 only setup on a GPT-OSS-120B endpoint.", "source_url": "https://www.cerebras.ai/blog/cerebras-launches-disaggregated-inference", "source_name": "Cerebras", "date": "2026-11-17", "category": "hardware"},
-    {"title": "SambaNova and Supermicro to sell SN50 decode racks beside NVIDIA GPUs", "summary": "Supermicro initially plans for 10,000 SN50 RDUs, starting with neoclouds and sovereign clouds.", "source_url": "https://sambanova.ai/press/sambanova-and-supermicro-partnership", "source_name": "SambaNova", "date": "2026-11-03", "category": "hardware"}
+    {
+      "title": "Qwen4-35B-A3B is out with day-0 vLLM support",
+      "summary": "Apache 2.0 multimodal MoE, 35B total and 3B active, native 1M token context. vLLM reports 514 tokens per second for a single request on one B300 with the FP8 checkpoint. Not listed on OpenRouter in the 2026-12-04T14:18Z pull.",
+      "source_url": "https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b",
+      "source_name": "vLLM",
+      "date": "2026-12-04",
+      "category": "model"
+    },
+    {
+      "title": "OpenRouter: Amazon Ergo had the best first 3 days of any American open-weight model in 2026",
+      "summary": "Measured on paid tokens. Across all open-weight models, Ergo ranks 5th, behind 3 DeepSeek launches and GLM 5.3 Flash.",
+      "source_url": "https://x.com/OpenRouter/status/2128844311580303532",
+      "source_name": "OpenRouter on X",
+      "date": "2026-12-04",
+      "category": "provider"
+    },
+    {
+      "title": "OpenRouter publishes a guide to running Chinese open weights on US or EU servers",
+      "summary": "DeepSeek, Kimi, GLM and MiniMax can be routed to providers outside China. The exception is Qwen3.8: Qwen3.8 Flash has public weights but only Alibaba serves it so far.",
+      "source_url": "https://openrouter.ai/blog/insights/run-deepseek-us-eu-servers/",
+      "source_name": "OpenRouter",
+      "date": "2026-12-03",
+      "category": "provider"
+    },
+    {
+      "title": "Mercor doubled inference volume on OpenRouter for the same spend",
+      "summary": "OpenRouter says Mercor now runs over 90% of its tokens on open-weight models and pays about 80% less per token, with guardrails enforced on every request.",
+      "source_url": "https://x.com/OpenRouter/status/2128562849987588214",
+      "source_name": "OpenRouter on X",
+      "date": "2026-12-03",
+      "category": "market"
+    },
+    {
+      "title": "US remote-access rules force GPU capacity meant for Chinese renters back on the market",
+      "summary": "CNBC reports Nvidia GPUs and data center capacity once meant for Chinese companies are being remarketed as providers adjust to the rules.",
+      "source_url": "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html",
+      "source_name": "CNBC",
+      "date": "2026-12-03",
+      "category": "policy"
+    },
+    {
+      "title": "SiPearl and Axelera AI launch a European sovereign AI server",
+      "summary": "Pairs the SiPearl Rhea1 CPU with the Axelera Europa accelerator. First deliveries in days, broad availability from 2027.",
+      "source_url": "https://sipearl.com/wp-content/uploads/2026/12/PR_SiPearl_Axelera_Ai_first_AI_European_server_VEN.pdf",
+      "source_name": "SiPearl",
+      "date": "2026-12-03",
+      "category": "hardware"
+    },
+    {
+      "title": "MAI-Transcribe 2.5 from Microsoft AI is live on OpenRouter",
+      "summary": "Speech to text at $0.10 per hour of audio, per OpenRouter. OpenRouter also added speech-to-text and rerank model listing endpoints to its API.",
+      "source_url": "https://x.com/OpenRouter/status/2128536731867869624",
+      "source_name": "OpenRouter on X",
+      "date": "2026-12-03",
+      "category": "model"
+    },
+    {
+      "title": "Baseten raises $3B Series G at a $30B valuation",
+      "summary": "Led by Sands Capital and Altimeter, across tranches at $26B and $30B. Baseten says ARR tripled since its last raise and it will expand its inference platform and compute footprint. Baseten is a live provider on OpenRouter (GLM 5.4 endpoint).",
+      "source_url": "https://www.baseten.co/blog/announcing-our-series-g/",
+      "source_name": "Baseten",
+      "date": "2026-12-03",
+      "category": "market"
+    },
+    {
+      "title": "MiniMax M4: 2.74T total, 66B active, 1M context, weights to follow",
+      "summary": "API price $0.80 in, $3.10 out, $0.05 cached input per million tokens. Weights not public yet, no date given. On OpenRouter it has one provider (MiniMax) as of this snapshot.",
+      "source_url": "https://www.minimax.io/blog/m4",
+      "source_name": "MiniMax",
+      "date": "2026-12-03",
+      "category": "model"
+    },
+    {
+      "title": "Google releases MedGemma 2 (26B MoE and E4B)",
+      "summary": "Open health models built on Gemma 4 with native medical tool calling and grounding.",
+      "source_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "source_name": "Google Research",
+      "date": "2026-12-03",
+      "category": "model"
+    },
+    {
+      "title": "Ai2 releases Molmo 3 (4B and 8B) with open data and code",
+      "summary": "Vision-language models for 3D grounding and spatial reasoning, weights, data and training code released.",
+      "source_url": "https://allenai.org/blog/molmo3",
+      "source_name": "Ai2",
+      "date": "2026-12-03",
+      "category": "model"
+    },
+    {
+      "title": "Google passed Anthropic in model spend on OpenRouter",
+      "summary": "On Sunday Google models took 51.5% of what OpenRouter users spent on Google plus Anthropic models, the first time this year. Secondary source, OpenRouter rankings not checked directly.",
+      "source_url": "https://finance.yahoo.com/technology/ai/articles/google-overtook-anthropic-ai-model-201617821.html",
+      "source_name": "Yahoo Finance",
+      "date": "2026-12-02",
+      "category": "market"
+    },
+    {
+      "title": "Axe Compute brings a 2,304 GPU B300 cluster live in Georgia",
+      "summary": "The neocloud says the cluster is generating revenue under a five-year, $352.6M enterprise contract.",
+      "source_url": "https://www.globenewswire.com/news-release/2026/12/02/3413895/37244/en/axe-compute-s-2-304-gpu-nvidia-b300-ai-factory-in-georgia-is-live-and-generating-revenue-under-352-6-million-five-year-contract.html",
+      "source_name": "GlobeNewswire",
+      "date": "2026-12-02",
+      "category": "market"
+    },
+    {
+      "title": "OpenRouter ships agent tracing with provider attempt spans",
+      "summary": "OpenTelemetry traces link app tool-call spans to OpenRouter generations and each provider attempt, including failures and timing.",
+      "source_url": "https://openrouter.ai/blog/tutorials/agent-tracing/",
+      "source_name": "OpenRouter",
+      "date": "2026-12-02",
+      "category": "provider"
+    },
+    {
+      "title": "Antseed raises $3.3M for an open inference network",
+      "summary": "$5.7M raised in total, co-led by 1confirmation and Spark Capital. Antseed reports 1.4T plus tokens served and a $1.9M annual run rate.",
+      "source_url": "https://antseed.com/blog/funding-the-open-intelligence-network/",
+      "source_name": "Antseed",
+      "date": "2026-12-01",
+      "category": "market"
+    },
+    {
+      "title": "Amazon ships Ergo, its first open-weight model",
+      "summary": "1.1T parameters, built for long-horizon agent and coding work. On OpenRouter it launched Dec 1 and had 10 endpoints across 8 providers in this snapshot.",
+      "source_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "source_name": "TechCrunch",
+      "date": "2026-12-01",
+      "category": "model"
+    },
+    {
+      "title": "AWS Trainium3SR pairs Trainium3 prefill with an SRAM decode chip",
+      "summary": "Amazon reports Ergo at up to 2,200 output tokens per second on Trainium3 plus Trainium3SR. Limited preview. Trainium4 targeted for the second half of 2027.",
+      "source_url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+      "source_name": "Amazon",
+      "date": "2026-12-01",
+      "category": "hardware"
+    },
+    {
+      "title": "Vera Rubin NVL72 instances are generally available on EC2",
+      "summary": "P7-VeraRubin UltraServers (72 Rubin GPUs per NVLink domain) and P7-Rubin instances, available through EC2 Capacity Blocks for ML.",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
+      "source_name": "AWS",
+      "date": "2026-12-01",
+      "category": "hardware"
+    },
+    {
+      "title": "Cerebras runs disaggregated inference in production",
+      "summary": "AMD Instinct GPUs do prefill and CS-3 systems do decode. Cerebras reports 5x throughput per megawatt against a CS-3 only setup on a GPT-OSS-120B endpoint.",
+      "source_url": "https://www.cerebras.ai/blog/cerebras-launches-disaggregated-inference",
+      "source_name": "Cerebras",
+      "date": "2026-11-17",
+      "category": "hardware"
+    },
+    {
+      "title": "SambaNova and Supermicro to sell SN50 decode racks beside NVIDIA GPUs",
+      "summary": "Supermicro initially plans for 10,000 SN50 RDUs, starting with neoclouds and sovereign clouds.",
+      "source_url": "https://sambanova.ai/press/sambanova-and-supermicro-partnership",
+      "source_name": "SambaNova",
+      "date": "2026-11-03",
+      "category": "hardware"
+    }
   ],
   "predictions": [
-    {"claim": "Most new open-weight drops on OpenRouter will reach 5 or more providers within 7 days.", "rationale": "GLM 5.4 had 7 provider endpoints and Amazon Ergo 10 endpoints within 2 to 3 days of launch in the Dec 3 and Dec 4 pulls. Two launches are a small sample.", "confidence": "med", "horizon": "next 30 days", "sources": ["https://openrouter.ai/api/v1/models/z-ai/glm-5.4/endpoints", "https://openrouter.ai/api/v1/models/amazon/ergo-1.0/endpoints"]},
-    {"claim": "MiniMax M4 will add third-party providers on OpenRouter within two weeks of its weights going public.", "rationale": "It has one provider today and weights are not out. Prior open drops filled in fast once weights were public. Depends on weight size (2.74T total) and license terms, both open questions.", "confidence": "med", "horizon": "2 weeks after weight release", "sources": ["https://www.minimax.io/blog/m4", "https://openrouter.ai/api/v1/models/minimax/minimax-m4/endpoints"]},
-    {"claim": "Decode-specialized hardware (Cerebras, SambaNova SN50, Groq-derived LPX, Trainium3SR) will show up as speed-tier endpoints that win routing on throughput-sensitive traffic.", "rationale": "Four vendors announced prefill and decode splits in Nov and Dec 2026. OpenRouter's router now weighs speed with price, which rewards fast decode.", "confidence": "low", "horizon": "6 months", "sources": ["https://www.cerebras.ai/blog/cerebras-launches-disaggregated-inference", "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip", "https://openrouter.ai/blog/announcements/how-we-rebuilt-provider-routing/"]},
-    {"claim": "Qwen4-35B-A3B will be listed on OpenRouter within 14 days.", "rationale": "It leads Hugging Face trending under Apache 2.0, and small MoE models are cheap to serve. Not listed in the Dec 4 snapshot.", "confidence": "high", "horizon": "14 days", "sources": ["https://huggingface.co/Qwen/Qwen4-35B-A3B", "https://openrouter.ai/api/v1/models"]}
+    {
+      "claim": "Most new open-weight drops on OpenRouter will reach 5 or more providers within 7 days.",
+      "rationale": "GLM 5.4 had 7 provider endpoints and Amazon Ergo 10 endpoints within 2 to 3 days of launch in the Dec 3 and Dec 4 pulls. Two launches are a small sample. OpenRouter says Ergo had the best first 3 days of any American open-weight model this year, which supports fast provider fill on demand.",
+      "confidence": "med",
+      "horizon": "next 30 days",
+      "sources": [
+        "https://openrouter.ai/api/v1/models/z-ai/glm-5.4/endpoints",
+        "https://openrouter.ai/api/v1/models/amazon/ergo-1.0/endpoints",
+        "https://x.com/OpenRouter/status/2128844311580303532"
+      ]
+    },
+    {
+      "claim": "MiniMax M4 will add third-party providers on OpenRouter within two weeks of its weights going public.",
+      "rationale": "It has one provider today and weights are not out. Prior open drops filled in fast once weights were public. Depends on weight size (2.74T total) and license terms, both open questions.",
+      "confidence": "med",
+      "horizon": "2 weeks after weight release",
+      "sources": [
+        "https://www.minimax.io/blog/m4",
+        "https://openrouter.ai/api/v1/models/minimax/minimax-m4/endpoints"
+      ]
+    },
+    {
+      "claim": "Decode-specialized hardware (Cerebras, SambaNova SN50, Groq-derived LPX, Trainium3SR) will show up as speed-tier endpoints that win routing on throughput-sensitive traffic.",
+      "rationale": "Four vendors announced prefill and decode splits in Nov and Dec 2026. OpenRouter's router now weighs speed with price, which rewards fast decode.",
+      "confidence": "low",
+      "horizon": "6 months",
+      "sources": [
+        "https://www.cerebras.ai/blog/cerebras-launches-disaggregated-inference",
+        "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+        "https://openrouter.ai/blog/announcements/how-we-rebuilt-provider-routing/"
+      ]
+    },
+    {
+      "claim": "Qwen4-35B-A3B will be listed on OpenRouter within 14 days.",
+      "rationale": "Still not listed in the 2026-12-04T14:18Z pull. Apache 2.0, day-0 vLLM support on NVIDIA, AMD and T-Head hardware, and a single-GPU footprint make it cheap for providers to stand up. It still leads Hugging Face trending.",
+      "confidence": "high",
+      "horizon": "14 days",
+      "sources": [
+        "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b",
+        "https://openrouter.ai/api/v1/models"
+      ]
+    },
+    {
+      "claim": "At least one new US or EU neocloud will join OpenRouter as a provider for Chinese open-weight models within 90 days.",
+      "rationale": "US remote-access rules are pushing GPU capacity back on the market (CNBC, Dec 3), new B300 clusters are coming online (Axe Compute), and OpenRouter is marketing US and EU hosting of DeepSeek, Kimi and GLM. Provider count was flat at 126 across today's two pulls, so this has not shown up yet.",
+      "confidence": "low",
+      "horizon": "90 days",
+      "sources": [
+        "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html",
+        "https://openrouter.ai/blog/insights/run-deepseek-us-eu-servers/",
+        "https://openrouter.ai/api/v1/providers"
+      ]
+    }
   ],
   "drops": [
-    {"name": "MiniMax M4", "author": "MiniMax", "date": "2026-12-03", "open_weight": "announced, weights pending", "source_url": "https://www.minimax.io/blog/m4", "openrouter_id": "minimax/minimax-m4"},
-    {"name": "GLM 5.4", "author": "Z.AI", "date": "2026-12-02", "open_weight": true, "source_url": "https://openrouter.ai/api/v1/models/z-ai/glm-5.4/endpoints", "openrouter_id": "z-ai/glm-5.4"},
-    {"name": "Amazon Ergo 1.0", "author": "Amazon", "date": "2026-12-01", "open_weight": true, "source_url": "https://www.aboutamazon.com/amazon-ergo", "openrouter_id": "amazon/ergo-1.0"},
-    {"name": "Qwen4-35B-A3B", "author": "Qwen", "date": "2026-12-03", "open_weight": true, "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B", "openrouter_id": null},
-    {"name": "MedGemma 2", "author": "Google", "date": "2026-12-03", "open_weight": true, "source_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/", "openrouter_id": null},
-    {"name": "Molmo 3", "author": "Ai2", "date": "2026-12-03", "open_weight": true, "source_url": "https://allenai.org/blog/molmo3", "openrouter_id": null},
-    {"name": "Gemini 4 Live", "author": "Google", "date": "2026-12-02", "open_weight": false, "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/", "openrouter_id": null}
+    {
+      "name": "MiniMax M4",
+      "author": "MiniMax",
+      "date": "2026-12-03",
+      "open_weight": "announced, weights pending",
+      "source_url": "https://www.minimax.io/blog/m4",
+      "openrouter_id": "minimax/minimax-m4"
+    },
+    {
+      "name": "GLM 5.4",
+      "author": "Z.AI",
+      "date": "2026-12-02",
+      "open_weight": true,
+      "source_url": "https://openrouter.ai/api/v1/models/z-ai/glm-5.4/endpoints",
+      "openrouter_id": "z-ai/glm-5.4"
+    },
+    {
+      "name": "Amazon Ergo 1.0",
+      "author": "Amazon",
+      "date": "2026-12-01",
+      "open_weight": true,
+      "source_url": "https://www.aboutamazon.com/amazon-ergo",
+      "openrouter_id": "amazon/ergo-1.0"
+    },
+    {
+      "name": "Qwen4-35B-A3B",
+      "author": "Qwen",
+      "date": "2026-12-04",
+      "open_weight": true,
+      "source_url": "https://huggingface.co/blog/qwen4",
+      "openrouter_id": null
+    },
+    {
+      "name": "MedGemma 2",
+      "author": "Google",
+      "date": "2026-12-03",
+      "open_weight": true,
+      "source_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "openrouter_id": null
+    },
+    {
+      "name": "Molmo 3",
+      "author": "Ai2",
+      "date": "2026-12-03",
+      "open_weight": true,
+      "source_url": "https://allenai.org/blog/molmo3",
+      "openrouter_id": null
+    },
+    {
+      "name": "Gemini 4 Live",
+      "author": "Google",
+      "date": "2026-12-02",
+      "open_weight": false,
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "openrouter_id": null
+    }
   ],
   "pricing_moves": [
-    {"model": "deepseek/deepseek-v4-flash-0731", "field": "prompt", "from_usd_per_m": 0.13, "to_usd_per_m": 0.0458, "window": "2026-12-04T01:28Z to 2026-12-04T08:53Z", "source_url": "https://openrouter.ai/api/v1/models", "note": "OpenRouter model list price, snapshot diff"},
-    {"model": "inclusionai/ling-3.1-flash", "field": "prompt", "from_usd_per_m": 0.075, "to_usd_per_m": 0.3, "window": "2026-12-04T01:28Z to 2026-12-04T08:53Z", "source_url": "https://openrouter.ai/api/v1/models", "note": "OpenRouter list price, snapshot diff"},
-    {"model": "minimax/minimax-m4", "field": "launch price", "from_usd_per_m": null, "to_usd_per_m": 0.8, "window": "2026-12-03", "source_url": "https://www.minimax.io/blog/m4", "note": "$0.80 in, $3.10 out, $0.05 cached input"}
+    {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "field": "prompt",
+      "from_usd_per_m": 0.2918,
+      "to_usd_per_m": 0.2245,
+      "window": "2026-12-04T09:17Z to 2026-12-04T14:18Z",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "note": "OpenRouter model list price, snapshot diff, down about 23%"
+    },
+    {
+      "model": "deepseek/deepseek-v3.2",
+      "field": "completion",
+      "from_usd_per_m": 0.38,
+      "to_usd_per_m": 0.8,
+      "window": "2026-12-04T09:17Z to 2026-12-04T14:18Z",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "note": "OpenRouter model list price, snapshot diff, more than doubled. Cause not checked (provider mix or list change)"
+    },
+    {
+      "model": "deepseek/deepseek-v4-pro",
+      "field": "prompt",
+      "from_usd_per_m": 0.89,
+      "to_usd_per_m": 0.8688,
+      "window": "2026-12-04T09:17Z to 2026-12-04T14:18Z",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "note": "OpenRouter model list price, snapshot diff"
+    },
+    {
+      "model": "deepseek/deepseek-v4-flash-0731",
+      "field": "prompt",
+      "from_usd_per_m": 0.13,
+      "to_usd_per_m": 0.0458,
+      "window": "2026-12-04T01:28Z to 2026-12-04T08:53Z",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "note": "OpenRouter model list price, snapshot diff"
+    },
+    {
+      "model": "inclusionai/ling-3.1-flash",
+      "field": "prompt",
+      "from_usd_per_m": 0.075,
+      "to_usd_per_m": 0.3,
+      "window": "2026-12-04T01:28Z to 2026-12-04T08:53Z",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "note": "OpenRouter list price, snapshot diff"
+    },
+    {
+      "model": "minimax/minimax-m4",
+      "field": "launch price",
+      "from_usd_per_m": null,
+      "to_usd_per_m": 0.8,
+      "window": "2026-12-03",
+      "source_url": "https://www.minimax.io/blog/m4",
+      "note": "$0.80 in, $3.10 out, $0.05 cached input"
+    }
   ],
   "hardware": [
-    {"name": "Trainium3SR", "vendor": "AWS", "kind": "SRAM decode chip paired with Trainium3", "status": "limited preview", "date": "2026-12-01", "source_url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"},
-    {"name": "Vera Rubin NVL72 (EC2 P7)", "vendor": "NVIDIA / AWS", "kind": "GPU rack scale", "status": "generally available", "date": "2026-12-01", "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/"},
-    {"name": "Instinct MI450X", "vendor": "AMD", "kind": "GPU, 288 GB HBM4", "status": "announced", "date": "2026-11-12", "source_url": "https://newsroom.amd.com/news/amd-advances-instinct-mi400-series-ai-scientific-computing/"},
-    {"name": "TPU 8tx and TPU 8i Max", "vendor": "Google", "kind": "TPU", "status": "announced", "date": "2026-11-09", "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/"},
-    {"name": "CS-3 disaggregated decode", "vendor": "Cerebras", "kind": "wafer-scale decode with AMD GPU prefill", "status": "in production", "date": "2026-11-17", "source_url": "https://www.cerebras.ai/blog/cerebras-launches-disaggregated-inference"},
-    {"name": "SN50 RDU racks", "vendor": "SambaNova / Supermicro", "kind": "dataflow decode chip", "status": "announced", "date": "2026-11-03", "source_url": "https://sambanova.ai/press/sambanova-and-supermicro-partnership"},
-    {"name": "Groq 3 LPX", "vendor": "NVIDIA (Groq license)", "kind": "LPU decode rack for Vera Rubin", "status": "in production since 2026-08-24 per NVIDIA, reported by Sulat", "date": "2026-11-22", "source_url": "https://news.sulat.com/2026/11/22/inference-chip-wars/"}
+    {
+      "name": "Rhea1 CPU plus Europa accelerator server",
+      "vendor": "SiPearl / Axelera AI",
+      "kind": "AI server, CPU plus accelerator",
+      "status": "announced, first deliveries in days",
+      "date": "2026-12-03",
+      "source_url": "https://sipearl.com/wp-content/uploads/2026/12/PR_SiPearl_Axelera_Ai_first_AI_European_server_VEN.pdf"
+    },
+    {
+      "name": "Trainium3SR",
+      "vendor": "AWS",
+      "kind": "SRAM decode chip paired with Trainium3",
+      "status": "limited preview",
+      "date": "2026-12-01",
+      "source_url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
+    },
+    {
+      "name": "Vera Rubin NVL72 (EC2 P7)",
+      "vendor": "NVIDIA / AWS",
+      "kind": "GPU rack scale",
+      "status": "generally available",
+      "date": "2026-12-01",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/"
+    },
+    {
+      "name": "Instinct MI450X",
+      "vendor": "AMD",
+      "kind": "GPU, 288 GB HBM4",
+      "status": "announced",
+      "date": "2026-11-12",
+      "source_url": "https://newsroom.amd.com/news/amd-advances-instinct-mi400-series-ai-scientific-computing/"
+    },
+    {
+      "name": "TPU 8tx and TPU 8i Max",
+      "vendor": "Google",
+      "kind": "TPU",
+      "status": "announced",
+      "date": "2026-11-09",
+      "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/"
+    },
+    {
+      "name": "CS-3 disaggregated decode",
+      "vendor": "Cerebras",
+      "kind": "wafer-scale decode with AMD GPU prefill",
+      "status": "in production",
+      "date": "2026-11-17",
+      "source_url": "https://www.cerebras.ai/blog/cerebras-launches-disaggregated-inference"
+    },
+    {
+      "name": "SN50 RDU racks",
+      "vendor": "SambaNova / Supermicro",
+      "kind": "dataflow decode chip",
+      "status": "announced",
+      "date": "2026-11-03",
+      "source_url": "https://sambanova.ai/press/sambanova-and-supermicro-partnership"
+    },
+    {
+      "name": "Groq 3 LPX",
+      "vendor": "NVIDIA (Groq license)",
+      "kind": "LPU decode rack for Vera Rubin",
+      "status": "in production since 2026-08-24 per NVIDIA, reported by Sulat",
+      "date": "2026-11-22",
+      "source_url": "https://news.sulat.com/2026/11/22/inference-chip-wars/"
+    }
   ]
 }

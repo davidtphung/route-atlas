@@ -223,14 +223,6 @@
   ],
   "drops": [
     {
-      "name": "MAI-Transcribe 2.5",
-      "author": "Microsoft AI",
-      "date": "2026-12-03",
-      "open_weight": false,
-      "source_url": "https://x.com/OpenRouter/status/2128536731867869624",
-      "openrouter_id": null
-    },
-    {
       "name": "MiniMax M4",
       "author": "MiniMax",
       "date": "2026-12-03",

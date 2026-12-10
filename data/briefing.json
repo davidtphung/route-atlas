@@ -1,9 +1,113 @@
 {
   "schema": 1,
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T14:24:14Z",
-  "generated_by": "ROUTE daily AI market briefing routine",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T14:19:51Z",
+  "generated_by": "ROUTE daily AI market briefing",
   "signals": [
+    {
+      "title": "OpenRouter: 71% of December spend went to models under 3 months old",
+      "summary": "OpenRouter says models over 6 months old got 11% of December spend so far, and 28 models launched on OpenRouter in the last 9 days.",
+      "source_url": "https://x.com/OpenRouter/status/2131018654620041516",
+      "source_name": "OpenRouter on X",
+      "date": "2026-12-10",
+      "category": "market"
+    },
+    {
+      "title": "Nvidia filing: it will buy neocloud partners' unsold capacity as buyer of last resort",
+      "summary": "Per an SEC filing reported by Crypto Briefing, Nvidia buys capacity from partners such as CoreWeave, Nebius and Crusoe only when they cannot sell it to third parties. Contingent commitments were $32B as of 2026-10-25, down from $36B three months earlier. Secondary source; primary filing not yet linked (GAP).",
+      "source_url": "https://cryptobriefing.com/nvidia-buys-unsold-neocloud-capacity-partners/",
+      "source_name": "Crypto Briefing",
+      "date": "2026-12-09",
+      "category": "market"
+    },
+    {
+      "title": "Crusoe lifts H200 on-demand price 26% to $5.40 and B300 10% to $9.90",
+      "summary": "Crusoe moved H100 from $3.90 to $4.50, H200 from $4.29 to $5.40 and B300 from $8.96 to $9.90 an hour. The same brief puts the H100 one-year contract index at $2.50 to $3.30.",
+      "source_url": "https://456xresearch.substack.com/p/crusoe-lifts-h200-rental-price-26",
+      "source_name": "456X Research",
+      "date": "2026-12-09",
+      "category": "pricing"
+    },
+    {
+      "title": "Together AI re-locks 3,072 H100s from ChronoScale at a 72% higher rate",
+      "summary": "A ChronoScale 8-K shows Addendum 7, signed December 3, leasing 3,072 H100 SXM5 GPUs to Together AI for 18 months from 2027-03-01, half the prior count at a 72% higher rate.",
+      "source_url": "https://theinference.org/article/together-ai-re-locks-3-072-h100s-from-chronoscale-for-18-months-at-a-72-higher-rate",
+      "source_name": "The Inference",
+      "date": "2026-12-03",
+      "category": "provider"
+    },
+    {
+      "title": "OpenRouter provider list grows from 127 to 129: Nscale and AnyScale added",
+      "summary": "Nscale (GB headquarters) and AnyScale now appear in /api/v1/providers. Neither served an endpoint in the 2026-12-10T04:17Z snapshot, and Hyperbolic, listed since 2026-12-08, still served none.",
+      "source_url": "https://openrouter.ai/api/v1/providers",
+      "source_name": "OpenRouter API",
+      "date": "2026-12-10",
+      "category": "provider"
+    },
+    {
+      "title": "FLUX 3.1 Video lands on OpenRouter at 50% off until December 23",
+      "summary": "Black Forest Labs' video model takes up to 8 image, video and audio references in one request.",
+      "source_url": "https://x.com/OpenRouter/status/2130726049822712066",
+      "source_name": "OpenRouter on X",
+      "date": "2026-12-09",
+      "category": "model"
+    },
+    {
+      "title": "Fireworks makes Specialized Model Inference generally available",
+      "summary": "Train, evaluate and serve custom models with per-token pricing and no idle serving charges.",
+      "source_url": "https://x.com/i/status/2130765320147337252",
+      "source_name": "Fireworks AI on X",
+      "date": "2026-12-09",
+      "category": "provider"
+    },
+    {
+      "title": "OpenRouter floor price moves: Nemotron 3.5 Lightning down 58%, Inkling up 25%",
+      "summary": "Headline prices in /api/v1/models since 2026-12-09T00:08Z: Nemotron 3.5 Lightning $0.06/$0.16 to $0.025/$0.10; Nemotron 3 Ultra $0.50/$2.20 to $0.30/$1.20; Inkling $1.00/$4.05 to $1.25/$5.06; DeepSeek V4 Flash 0731 $0.0458/$0.27 to $0.06/$0.18.",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "source_name": "OpenRouter API",
+      "date": "2026-12-10",
+      "category": "pricing"
+    },
+    {
+      "title": "Canaccord starts CoreWeave and Nvidia at buy",
+      "summary": "Price targets of $80 for CoreWeave, 78% above its Tuesday close, and $180 for Nvidia.",
+      "source_url": "https://www.cnbc.com/2026/12/09/nvidia-and-this-beaten-down-neocloud-stock-are-buys-canaccord-says.html",
+      "source_name": "CNBC",
+      "date": "2026-12-09",
+      "category": "market"
+    },
+    {
+      "title": "Qwen-SVG: Alibaba unifies vision, language and audio generation as code",
+      "summary": "Qwen's first model that writes images and audio as code, such as shapes as SVG paths. Weight availability not stated in the post (GAP).",
+      "source_url": "https://x.com/Alibaba_Qwen/status/2130971078004724007",
+      "source_name": "Qwen on X",
+      "date": "2026-12-10",
+      "category": "model"
+    },
+    {
+      "title": "Maximo Atlas 1.6 Preview: 1M context, video input, half price until December 14",
+      "summary": "Maximo reports 66% on Agents' Last Exam, nearly twice Atlas 1.5. Not on OpenRouter as of the 14:17Z pull.",
+      "source_url": "https://maximoai.co/news/introducing-maximo-atlas-1-6",
+      "source_name": "Maximo AI",
+      "date": "2026-12-09",
+      "category": "model"
+    },
+    {
+      "title": "New open weights Dec 7 to 8: Sage Evolve 35B, Nex N3 266B, Nanbeige4.3 3B",
+      "summary": "Shanghai AI Lab's Sage Evolve is 36B total with 3B active; Nex-AGI's Nex N3 is 265B with 13.8B active. None are on OpenRouter as of the 14:17Z pull.",
+      "source_url": "https://doesitrun.ai/new-models/",
+      "source_name": "DoesItRun.ai",
+      "date": "2026-12-08",
+      "category": "model"
+    },
+    {
+      "title": "Axelera unveils Titania, a two-chiplet data center inference design",
+      "summary": "Third generation digital in-memory compute, adds floating point, ships as PCIe cards or multi-module baseboards. Aimed at interactive, multi-user serving.",
+      "source_url": "https://www.astutegroup.com/news/general/axelera-ai-unveils-two-chiplet-titania-design-for-data-centre-inference/",
+      "source_name": "Astute Group",
+      "date": "2026-12-10",
+      "category": "hardware"
+    },
     {
       "title": "Qwen4 35B A3B tops Hugging Face trending; Darkbloom int4 now cheapest OpenRouter host",
       "summary": "Qwen/Qwen4-35B-A3B was the top trending model on Hugging Face on December 9. On OpenRouter it has 12 endpoints across 10 providers; Darkbloom, absent from the 2026-12-09T00:08Z snapshot, now serves it at $0.024 in and $0.144 out in int4, down from a $0.06 floor.",
@@ -219,113 +323,37 @@
       "source_name": "Together AI on X",
       "date": "2026-12-06",
       "category": "provider"
-    },
-    {
-      "title": "OpenRouter turns on hybrid post-quantum key exchange",
-      "summary": "Site and API use hybrid X25519MLKEM768 when a TLS 1.3 client offers it, with classical fallback. BYOK keys and stored secrets already use 256-bit symmetric encryption.",
-      "source_url": "https://x.com/OpenRouter/status/2129644438808866853",
-      "source_name": "OpenRouter on X",
-      "date": "2026-12-06",
-      "category": "provider"
-    },
-    {
-      "title": "Ai2 releases DR Tulu 2, an open 4B deep research agent",
-      "summary": "Built on Qwen3.5-4B and trained with RL in simulated search environments. Weights, training code and environments are public. Not on OpenRouter.",
-      "source_url": "https://allenai.org/blog/dr-tulu2",
-      "source_name": "Ai2",
-      "date": "2026-12-06",
-      "category": "model"
-    },
-    {
-      "title": "Tencent raises its first-party Hy3 price on OpenRouter by 60%",
-      "summary": "Tencent's endpoint for tencent/hy3 moved from $0.0825 to $0.132 per million input tokens and from $0.33 to $0.528 per million output tokens. Hy4 Preview rose about 11%, from $0.7506 to $0.834 in and $2.2509 to $2.501 out. Tencent is the only provider on Hy3.",
-      "source_url": "https://openrouter.ai/api/v1/models/tencent/hy3/endpoints",
-      "source_name": "OpenRouter API",
-      "date": "2026-12-06",
-      "category": "pricing"
-    },
-    {
-      "title": "Baidu and StreamLake cut DeepSeek V4 Flash to about $0.028 in, $0.056 out",
-      "summary": "Both endpoints dropped about 34% since the Dec 5 snapshot (Baidu from $0.0421 in and $0.0843 out). They are now the two cheapest of 12 DeepSeek V4 Flash endpoints on OpenRouter, more than 2x below the next one.",
-      "source_url": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4-flash/endpoints",
-      "source_name": "OpenRouter API",
-      "date": "2026-12-06",
-      "category": "pricing"
-    },
-    {
-      "title": "Relace cuts DeepSeek V4.1 Flash by a third; Crusoe adds a fast tier",
-      "summary": "Relace moved from $0.12 to $0.08 in and $0.50 to $0.33 out. Crusoe added a fp8 fast endpoint at $0.58 in and $2.40 out. Krea's endpoints dropped off V4.1 Flash 1017 and GLM-5.3. V4.1 Flash now has 33 endpoints from 23 providers.",
-      "source_url": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash/endpoints",
-      "source_name": "OpenRouter API",
-      "date": "2026-12-06",
-      "category": "pricing"
-    },
-    {
-      "title": "vLLM made DeepSeek V4.1 Flash over 1.7x faster on GB300 NVL72 in six weeks",
-      "summary": "SemiAnalysis reports the gain on agentic long-context inference workloads, credited to Inferact, NVIDIA's CentML team and other vLLM contributors.",
-      "source_url": "https://x.com/SemiAnalysis_/status/2129411529778798984",
-      "source_name": "SemiAnalysis on X",
-      "date": "2026-12-06",
-      "category": "provider"
-    },
-    {
-      "title": "SemiAnalysis: Gemini 4 Neon caching fixed in Antigravity, not in the API",
-      "summary": "Going from about 70% to about 94% cache hits cut Neon's cost from $1,129 to $445 per billion input tokens. SemiAnalysis says its API runs still hit 86% to 89%, so API customers still pay for the misses.",
-      "source_url": "https://x.com/SemiAnalysis_/status/2129380384475349205",
-      "source_name": "SemiAnalysis on X",
-      "date": "2026-12-06",
-      "category": "market"
-    },
-    {
-      "title": "Wafer and Decart trim prices on Kimi K3.1 Pro and GLM-5.3",
-      "summary": "Wafer's US endpoint for Kimi K3.1 Pro cut output from $8.80 to $8.10 per million. Decart cut GLM-5.3 from $0.62 to $0.56 in and $1.99 to $1.81 out. io.net raised Amazon Ergo from $0.90 to $0.95 in and Featherless raised Qwen4-35B-A3B from $0.054 to $0.06 in.",
-      "source_url": "https://openrouter.ai/api/v1/models/moonshotai/kimi-k3.1-pro/endpoints",
-      "source_name": "OpenRouter API",
-      "date": "2026-12-06",
-      "category": "pricing"
-    },
-    {
-      "title": "Nvidia and Cerebras split agent inference: GB300 does prefill, CS-3 generates tokens",
-      "summary": "Multiyear collaboration announced at GTC Washington, with Nvidia Dynamo coordinating the two stages. No pricing, capacity or benchmark figures released.",
-      "source_url": "https://polylog.news/ai/2026-12-05/nvidia-and-cerebras-split-agent-inference-with-gb300-racks-r",
-      "source_name": "Polylog",
-      "date": "2026-12-05",
-      "category": "hardware"
-    },
-    {
-      "title": "B300 and GB300 rental contracts fell 10% month on month in November",
-      "summary": "SemiAnalysis called it the first easing for many contracts and said it does not reflect weak demand. Musk replied that large, well-networked blocks are rising in price while blocks under about 5,000 GPUs are falling. SemiAnalysis lists 2027 supply including over 600MW from NVIDIA AICP and 3GW SpaceX plans to sell short term.",
-      "source_url": "https://www.investing.com/news/stock-market-news/musk-says-large-ai-chip-rental-prices-are-rising-as-smallcluster-rates-fall-5069000",
-      "source_name": "Investing.com",
-      "date": "2026-12-05",
-      "category": "market"
-    },
-    {
-      "title": "Baidu cuts DeepSeek V4 Pro on OpenRouter to $0.25 in, $0.50 out",
-      "summary": "Down from $0.686 and $1.372 in the Dec 4 snapshot, about 64% lower. Baidu is now the cheapest of 10 endpoints; the next cheapest is Relace at $0.89 in.",
-      "source_url": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4-pro/endpoints",
-      "source_name": "OpenRouter API",
-      "date": "2026-12-05",
-      "category": "pricing"
-    },
-    {
-      "title": "MiniMax doubles its first-party price for M3.1 Flash on OpenRouter",
-      "summary": "MiniMax's own endpoint moved from $0.075 in, $0.30 out to $0.15 and $0.60, now matching most third-party hosts. Inferact vLLM is now cheapest at $0.135 and $0.54.",
-      "source_url": "https://openrouter.ai/api/v1/models/minimax/minimax-m3.1-flash/endpoints",
-      "source_name": "OpenRouter API",
-      "date": "2026-12-05",
-      "category": "pricing"
-    },
-    {
-      "title": "Amazon Ergo reaches 13 endpoints on OpenRouter; Relace undercuts Bedrock",
-      "summary": "Up from 11 in the Dec 4 snapshot. New: Relace at $0.80 in, $2.50 out, and PrimaLabs at $1.00 and $3.00. Qwen4-35B-A3B is listed with 8 endpoints about a day and a half after OpenRouter listed it.",
-      "source_url": "https://openrouter.ai/api/v1/models/amazon/ergo-1.0/endpoints",
-      "source_name": "OpenRouter API",
-      "date": "2026-12-05",
-      "category": "provider"
     }
   ],
   "predictions": [
+    {
+      "claim": "At least one more GPU cloud besides Crusoe will publicly raise on-demand H100 or H200 list prices by 2027-01-09.",
+      "rationale": "Crusoe raised H100, H200 and B300 on-demand prices; Together re-signed H100s at a 72% higher rate; CoreWeave's CFO said Ampere and Hopper prices rose 30 to 50% in Q3. Rising GPU rent feeds directly into provider token prices on OpenRouter.",
+      "confidence": "med",
+      "horizon": "30 days",
+      "sources": [
+        "https://456xresearch.substack.com/p/crusoe-lifts-h200-rental-price-26",
+        "https://theinference.org/article/together-ai-re-locks-3-072-h100s-from-chronoscale-for-18-months-at-a-72-higher-rate"
+      ]
+    },
+    {
+      "claim": "At least one of Hyperbolic, Nscale or AnyScale will serve a live OpenRouter endpoint by 2026-12-24.",
+      "rationale": "All three are in /api/v1/providers (129 entries on 2026-12-10) with zero endpoints in the 04:17Z snapshot. Hyperbolic has sat listed with no endpoints since 2026-12-08, so onboarding is not instant.",
+      "confidence": "med",
+      "horizon": "14 days",
+      "sources": [
+        "https://openrouter.ai/api/v1/providers"
+      ]
+    },
+    {
+      "claim": "OpenRouter's next spend-mix update will again show more than 60% of spend on models under 3 months old.",
+      "rationale": "71% of December spend so far went to models under 3 months old, with 28 launches in 9 days. Providers that are slow to host new drops lose share fast.",
+      "confidence": "med",
+      "horizon": "30 days",
+      "sources": [
+        "https://x.com/OpenRouter/status/2131018654620041516"
+      ]
+    },
     {
       "claim": "At least two OpenRouter providers will raise prompt or completion prices on DeepSeek V4.1 Flash 1017, GLM-5.3 Flash or Kimi K3 within 30 days, excluding DeepSeek first-party peak and off-peak swings.",
       "rationale": "GPU input costs are rising: Crusoe lifted on-demand H100 15% on Dec 8, CoreWeave says older-GPU prices rose 30 to 50% in Q3, and neoclouds now ask inference providers for 50% or more upfront. Inference.net already raised Kimi K3 4.4x on Dec 7.",
@@ -505,6 +533,54 @@
   ],
   "drops": [
     {
+      "name": "Qwen-SVG",
+      "author": "Alibaba Qwen",
+      "date": "2026-12-10",
+      "open_weight": "not stated",
+      "source_url": "https://x.com/Alibaba_Qwen/status/2130971078004724007",
+      "openrouter_id": null
+    },
+    {
+      "name": "Maximo Atlas 1.6 Preview",
+      "author": "Maximo AI",
+      "date": "2026-12-09",
+      "open_weight": false,
+      "source_url": "https://maximoai.co/news/introducing-maximo-atlas-1-6",
+      "openrouter_id": null
+    },
+    {
+      "name": "Simbian-1 Forester",
+      "author": "Simbian",
+      "date": "2026-12-09",
+      "open_weight": "not stated, post-trained from an open weight 27B model",
+      "source_url": "https://simbian.ai/press-releases/simbian-releases-the-world-s-first-ai-model-with-an-emergent-cyber-defense-capability",
+      "openrouter_id": null
+    },
+    {
+      "name": "Sage Evolve 35B",
+      "author": "Shanghai AI Lab",
+      "date": "2026-12-08",
+      "open_weight": true,
+      "source_url": "https://doesitrun.ai/new-models/",
+      "openrouter_id": null
+    },
+    {
+      "name": "Nex N3 266B",
+      "author": "Nex-AGI",
+      "date": "2026-12-08",
+      "open_weight": true,
+      "source_url": "https://doesitrun.ai/new-models/",
+      "openrouter_id": null
+    },
+    {
+      "name": "Nanbeige4.3-3B",
+      "author": "Nanbeige (BOSS Zhipin)",
+      "date": "2026-12-08",
+      "open_weight": true,
+      "source_url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "openrouter_id": null
+    },
+    {
       "name": "Nano Banana 3",
       "author": "Google",
       "date": "2026-12-08",
@@ -642,6 +718,69 @@
     }
   ],
   "pricing_moves": [
+    {
+      "model": "nvidia/nemotron-3.5-lightning",
+      "field": "prompt",
+      "from_usd_per_m": 0.06,
+      "to_usd_per_m": 0.025,
+      "window": "snapshot 2026-12-09T00:08Z vs live pull 2026-12-10T14:17Z",
+      "source_url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
+      "note": "Completion $0.16 to $0.10. Headline price in /api/v1/models."
+    },
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "field": "prompt",
+      "from_usd_per_m": 0.5,
+      "to_usd_per_m": 0.3,
+      "window": "snapshot 2026-12-09T00:08Z vs live pull 2026-12-10T14:17Z",
+      "source_url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b",
+      "note": "Completion $2.20 to $1.20."
+    },
+    {
+      "model": "thinkingmachines/inkling",
+      "field": "prompt",
+      "from_usd_per_m": 1.0,
+      "to_usd_per_m": 1.25,
+      "window": "snapshot 2026-12-09T00:08Z vs live pull 2026-12-10T14:17Z",
+      "source_url": "https://openrouter.ai/thinkingmachines/inkling",
+      "note": "Completion $4.05 to $5.0625."
+    },
+    {
+      "model": "deepseek/deepseek-v4-flash-0731",
+      "field": "completion",
+      "from_usd_per_m": 0.27,
+      "to_usd_per_m": 0.18,
+      "window": "snapshot 2026-12-09T00:08Z vs live pull 2026-12-10T14:17Z",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-v4-flash-0731",
+      "note": "Prompt $0.0458 to $0.06."
+    },
+    {
+      "model": "google/gemma-3-4b-it",
+      "field": "completion",
+      "from_usd_per_m": 0.05,
+      "to_usd_per_m": 0.1,
+      "window": "snapshot 2026-12-09T00:08Z vs live pull 2026-12-10T14:17Z",
+      "source_url": "https://openrouter.ai/google/gemma-3-4b-it",
+      "note": "Prompt $0.04 to $0.05."
+    },
+    {
+      "model": "deepseek/deepseek-v4-pro",
+      "field": "prompt",
+      "from_usd_per_m": 0.4936,
+      "to_usd_per_m": 0.808,
+      "window": "snapshot 2026-12-10T04:17Z vs live pull 2026-12-10T14:17Z",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
+      "note": "Same-day move; likely DeepSeek peak and off-peak pricing, not a list change."
+    },
+    {
+      "model": "qwen/qwen3.5-27b:tee",
+      "field": "completion",
+      "from_usd_per_m": 1.725,
+      "to_usd_per_m": 1.5,
+      "window": "snapshot 2026-12-10T04:17Z vs live pull 2026-12-10T14:17Z",
+      "source_url": "https://openrouter.ai/qwen/qwen3.5-27b",
+      "note": "TEE variant."
+    },
     {
       "model": "qwen/qwen4-35b-a3b",
       "field": "prompt",
@@ -1004,6 +1143,22 @@
     }
   ],
   "hardware": [
+    {
+      "name": "Titania",
+      "vendor": "Axelera AI",
+      "kind": "inference accelerator, two chiplets, digital in-memory compute",
+      "status": "announced",
+      "date": "2026-12-10",
+      "source_url": "https://www.astutegroup.com/news/general/axelera-ai-unveils-two-chiplet-titania-design-for-data-centre-inference/"
+    },
+    {
+      "name": "M1 analog processor running Qwen 2.5",
+      "vendor": "Mythic",
+      "kind": "analog compute-in-memory",
+      "status": "demonstrated",
+      "date": "2026-12-09",
+      "source_url": "https://www.mythic.ai/newsroom/mythic-demonstrates-breakthrough"
+    },
     {
       "name": "GB300 NVL72 prefill plus CS-3 decode",
       "vendor": "Nvidia / Cerebras",

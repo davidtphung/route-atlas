@@ -1,9 +1,73 @@
 {
   "schema": 1,
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T14:22:26Z",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T14:23:10Z",
   "generated_by": "ROUTE daily AI market briefing",
   "signals": [
+    {
+      "title": "DeepSeek V4.1 Flash 1214 ships with open weights and is live on OpenRouter day one",
+      "summary": "DeepSeek released V4.1 Flash 1214 on Hugging Face and its API on Dec 14. Its model card reports Terminal-Bench 4.1 at 61.1, up from 39.2 for Flash 1017. OpenRouter lists it as deepseek/deepseek-v4.1-flash-1214 with a 1,048,576 token context.",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "source_name": "DeepSeek on Hugging Face",
+      "date": "2026-12-14",
+      "category": "model"
+    },
+    {
+      "title": "Cloudflare undercuts DeepSeek by half on Flash 1214 at launch",
+      "summary": "OpenRouter's endpoint list for deepseek-v4.1-flash-1214 shows two providers: Cloudflare at $0.075 in and $0.30 out per million tokens, and DeepSeek first party at $0.15 in and $0.60 out.",
+      "source_url": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1214/endpoints",
+      "source_name": "OpenRouter API",
+      "date": "2026-12-14",
+      "category": "provider"
+    },
+    {
+      "title": "Fal in talks at a $15B target; Fireworks weighs a round near $30B",
+      "summary": "GMT Eight reports Fal held early talks at a $15B target valuation that could rise to $17B to $20B, and that Fireworks AI is considering a round that could reach $30B. Fireworks said it completed an employee share sale led by Atlas Capital at $17.5B.",
+      "source_url": "https://gmteight.com/flash/detail/1531714",
+      "source_name": "GMT Eight",
+      "date": "2026-12-14",
+      "category": "market"
+    },
+    {
+      "title": "Inference providers move to own GPUs as neoclouds demand upfront payment",
+      "summary": "Newcomer reports Modal is considering buying its own GPU clusters, with its CEO saying economics are shifting toward ownership. It also cites an investor saying Fireworks is finalizing a round that could value it as high as $40B.",
+      "source_url": "https://www.newcomer.co/p/inference-providers-move-to-invest",
+      "source_name": "Newcomer",
+      "date": "2026-12-08",
+      "category": "market"
+    },
+    {
+      "title": "Nvidia 10-Q: neocloud partners faced capital and build delays",
+      "summary": "A weekly roundup says Nvidia's quarterly filing states its neocloud partners have faced delays raising capital and finishing data centers, and that Nvidia agreed to buy capacity they cannot resell. Secondary source; the filing text itself is GAP here.",
+      "source_url": "https://neoxis.ai/blog/ai-infrastructure-news-2026-12-14/",
+      "source_name": "NEOXIS",
+      "date": "2026-12-14",
+      "category": "market"
+    },
+    {
+      "title": "OpenRouter price moves: Qwen3.8 27B prompt up 11x, GLM 5.1 up 49%, Muse Glimmer down 57%",
+      "summary": "Day over day headline prices: Qwen3.8 27B prompt $0.04 to $0.45, GLM 5.1 prompt $0.94 to $1.40, GLM 4.7 prompt $0.40 to $0.60, Meta Muse Glimmer 30B prompt $0.30 to $0.13, Nemotron 3.5 Lightning prompt $0.05 to $0.02, GPT-5.6 Sol $5.50 to $5.00 in.",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "source_name": "OpenRouter API",
+      "date": "2026-12-14",
+      "category": "pricing"
+    },
+    {
+      "title": "GLM 5.3 free tier and GLM Latest free alias appear on OpenRouter",
+      "summary": "z-ai/glm-5.3:free and ~z-ai/glm-latest:free were not in the Dec 13 pull and are in the Dec 14 pull, both at $0. The GLM 5.3 free endpoint lists Decart as its provider.",
+      "source_url": "https://openrouter.ai/api/v1/models/z-ai/glm-5.3:free/endpoints",
+      "source_name": "OpenRouter API",
+      "date": "2026-12-14",
+      "category": "provider"
+    },
+    {
+      "title": "Hugging Face trending: Qwen4 35B A3B and its quants hold four of the top five spots",
+      "summary": "Qwen/Qwen4-35B-A3B leads Hugging Face trending with 9,426 likes, followed by three GGUF quant repos. DeepSeek V4.1 Flash 1214 is fifth with 933 likes.",
+      "source_url": "https://huggingface.co/models?sort=trending",
+      "source_name": "Hugging Face",
+      "date": "2026-12-14",
+      "category": "model"
+    },
     {
       "title": "OpenRouter: agentic tokens hit 203 trillion in the week of Nov 23",
       "summary": "OpenRouter posted that agentic tokens on its platform reached 203 trillion in the week of Nov 23. It projects 5.6 quadrillion by the start of December 2027, assuming last year's token growth rate holds.",
@@ -259,73 +323,39 @@
       "source_name": "Astute Group",
       "date": "2026-12-10",
       "category": "hardware"
-    },
-    {
-      "title": "Nscale pauses its Monarch campus for Anthropic and scraps $1.65B Anyscale deal",
-      "summary": "Reuters reports Nscale is pausing construction at its West Virginia Monarch Compute Campus while it finalizes project financing, and that it scrapped a $1.65 billion deal to buy Anyscale. Analysts quoted expect neocloud consolidation if financing tightens.",
-      "source_url": "https://www.investing.com/news/stock-market-news/nscale-to-temporarily-pause-work-at-west-virginia-ai-campus-over-financing-delays-5077953",
-      "source_name": "Reuters via Investing.com",
-      "date": "2026-12-09",
-      "category": "provider"
-    },
-    {
-      "title": "OpenRouter test: subagents cut cost per task 77% with Haiku workers",
-      "summary": "OpenRouter's Nov 19 test of its Subagent server tool found Claude Sonnet 5.5 read 88% fewer tokens with Claude Haiku 5.5 workers, cost per task fell from $0.087 to $0.020, all 10 answers stayed correct, and tasks took about twice as long.",
-      "source_url": "https://openrouter.ai/blog/tutorials/subagents/",
-      "source_name": "OpenRouter Blog",
-      "date": "2026-12-09",
-      "category": "market"
-    },
-    {
-      "title": "Perimeter Compute raises $41M seed to put inference GPUs in powered buildings",
-      "summary": "Prelude Ventures led the round with Jane Street, Castle Island and others. Perimeter fits existing metro buildings with spare electrical and cooling capacity as Inference Hubs to skip multi year power and permit waits.",
-      "source_url": "https://www.prnewswire.com/news-releases/perimeter-compute-raises-41m-to-turn-stranded-building-power-into-ai-compute-302962380.html",
-      "source_name": "PR Newswire",
-      "date": "2026-12-09",
-      "category": "market"
-    },
-    {
-      "title": "Nvidia filing: it will buy neocloud partners' unsold capacity as buyer of last resort",
-      "summary": "Per an SEC filing reported by Crypto Briefing, Nvidia buys capacity from partners such as CoreWeave, Nebius and Crusoe only when they cannot sell it to third parties. Contingent commitments were $32B as of 2026-10-25, down from $36B three months earlier. Secondary source; primary filing not yet linked (GAP).",
-      "source_url": "https://cryptobriefing.com/nvidia-buys-unsold-neocloud-capacity-partners/",
-      "source_name": "Crypto Briefing",
-      "date": "2026-12-09",
-      "category": "market"
-    },
-    {
-      "title": "Crusoe lifts H200 on-demand price 26% to $5.40 and B300 10% to $9.90",
-      "summary": "Crusoe moved H100 from $3.90 to $4.50, H200 from $4.29 to $5.40 and B300 from $8.96 to $9.90 an hour. The same brief puts the H100 one-year contract index at $2.50 to $3.30.",
-      "source_url": "https://456xresearch.substack.com/p/crusoe-lifts-h200-rental-price-26",
-      "source_name": "456X Research",
-      "date": "2026-12-09",
-      "category": "pricing"
-    },
-    {
-      "title": "FLUX 3.1 Video lands on OpenRouter at 50% off until December 23",
-      "summary": "Black Forest Labs' video model takes up to 8 image, video and audio references in one request.",
-      "source_url": "https://x.com/OpenRouter/status/2130726049822712066",
-      "source_name": "OpenRouter on X",
-      "date": "2026-12-09",
-      "category": "model"
-    },
-    {
-      "title": "Fireworks makes Specialized Model Inference generally available",
-      "summary": "Train, evaluate and serve custom models with per-token pricing and no idle serving charges.",
-      "source_url": "https://x.com/i/status/2130765320147337252",
-      "source_name": "Fireworks AI on X",
-      "date": "2026-12-09",
-      "category": "provider"
-    },
-    {
-      "title": "Canaccord starts CoreWeave and Nvidia at buy",
-      "summary": "Price targets of $80 for CoreWeave, 78% above its Tuesday close, and $180 for Nvidia.",
-      "source_url": "https://www.cnbc.com/2026/12/09/nvidia-and-this-beaten-down-neocloud-stock-are-buys-canaccord-says.html",
-      "source_name": "CNBC",
-      "date": "2026-12-09",
-      "category": "market"
     }
   ],
   "predictions": [
+    {
+      "claim": "At least 3 providers will serve deepseek/deepseek-v4.1-flash-1214 on OpenRouter by 2026-12-28.",
+      "rationale": "Two serve it at launch (Cloudflare and DeepSeek). It is open weight, trending fifth on Hugging Face, and keeps the deepseek-flash API id, so demand carries over. Prior Flash checkpoints drew multiple third party endpoints. Risk: a 1M context MoE takes provider work to tune.",
+      "confidence": "med",
+      "horizon": "14 days",
+      "sources": [
+        "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1214/endpoints",
+        "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      ]
+    },
+    {
+      "claim": "Fal or Fireworks AI will announce a priced funding round by 2027-01-31.",
+      "rationale": "GMT Eight reports Fal talks at $15B to $20B and Fireworks weighing about $30B; Newcomer cites an investor saying Fireworks is finalizing a round up to $40B. Baseten closed $3B at $30B on Dec 3. Risk: Fal talks are described as early stage.",
+      "confidence": "med",
+      "horizon": "7 weeks",
+      "sources": [
+        "https://gmteight.com/flash/detail/1531714",
+        "https://www.newcomer.co/p/inference-providers-move-to-invest",
+        "https://www.baseten.co/blog/announcing-our-series-g/"
+      ]
+    },
+    {
+      "claim": "Cloudflare will remain the cheapest OpenRouter endpoint for deepseek-v4.1-flash-1214 on 2026-12-28.",
+      "rationale": "It launched at half the first party price and Workers AI has been adding open weight models (Clef 2 on Dec 11). Risk: low cost GPU providers such as those pricing GLM 5.3 Flash under $0.10 often enter below incumbents.",
+      "confidence": "low",
+      "horizon": "14 days",
+      "sources": [
+        "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1214/endpoints"
+      ]
+    },
     {
       "claim": "OpenRouter will publish a weekly agentic token figure above 203 trillion for a December 2026 week by 2027-01-15.",
       "rationale": "OpenRouter's own projection (203T in the week of Nov 23 to 5.6 quadrillion by Dec 2027) assumes last year's growth rate, and new frontier launches such as GPT-6.3 Astra listed day one. Risk: holiday weeks usually dip, and OpenRouter may not publish a weekly figure.",
@@ -621,6 +651,14 @@
   ],
   "drops": [
     {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "author": "DeepSeek",
+      "date": "2026-12-14",
+      "open_weight": true,
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "openrouter_id": "deepseek/deepseek-v4.1-flash-1214"
+    },
+    {
       "name": "Bienenelfe-Mini",
       "author": "Aleph Alpha",
       "date": "2026-12-12",
@@ -870,6 +908,78 @@
     }
   ],
   "pricing_moves": [
+    {
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "field": "launch price",
+      "from_usd_per_m": null,
+      "to_usd_per_m": 0.15,
+      "window": "routine pull 2026-12-13 vs live pull 2026-12-14T14:23Z",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "note": "Headline $0.15 in, $0.60 out. Cloudflare endpoint at $0.075 in, $0.30 out."
+    },
+    {
+      "model": "qwen/qwen3.8-27b",
+      "field": "prompt",
+      "from_usd_per_m": 0.04,
+      "to_usd_per_m": 0.45,
+      "window": "routine pull 2026-12-13 vs live pull 2026-12-14T14:23Z",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "note": "Completion $1.35 to $3.00. Likely the cheapest endpoint left or repriced; endpoint driving the move is GAP."
+    },
+    {
+      "model": "z-ai/glm-5.1",
+      "field": "prompt",
+      "from_usd_per_m": 0.9394,
+      "to_usd_per_m": 1.4,
+      "window": "routine pull 2026-12-13 vs live pull 2026-12-14T14:23Z",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "note": "Completion $2.95 to $4.40. GLM 4.7 prompt also $0.40 to $0.60."
+    },
+    {
+      "model": "meta/muse-glimmer-30b",
+      "field": "prompt",
+      "from_usd_per_m": 0.3,
+      "to_usd_per_m": 0.13,
+      "window": "routine pull 2026-12-13 vs live pull 2026-12-14T14:23Z",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "note": "Completion $1.20 to $0.90."
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning",
+      "field": "prompt",
+      "from_usd_per_m": 0.05,
+      "to_usd_per_m": 0.02,
+      "window": "routine pull 2026-12-13 vs live pull 2026-12-14T14:23Z",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "note": "Completion $0.16 to $0.09."
+    },
+    {
+      "model": "openai/gpt-5.6-sol",
+      "field": "prompt",
+      "from_usd_per_m": 5.5,
+      "to_usd_per_m": 5,
+      "window": "routine pull 2026-12-13 vs live pull 2026-12-14T14:23Z",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "note": "Completion $33 to $30."
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "field": "prompt",
+      "from_usd_per_m": 0.14,
+      "to_usd_per_m": 0.05,
+      "window": "routine pull 2026-12-13 vs live pull 2026-12-14T14:23Z",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "note": "Completion $0.42 to $0.48. Headline price; endpoint driving the move is GAP."
+    },
+    {
+      "model": "qwen/qwen3.7-plus",
+      "field": "prompt",
+      "from_usd_per_m": 0.2208,
+      "to_usd_per_m": 0.32,
+      "window": "routine pull 2026-12-13 vs live pull 2026-12-14T14:23Z",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "note": "Completion $0.88 to $1.28."
+    },
     {
       "model": "qwen/qwen3-vl-235b-a22b-instruct",
       "field": "completion",

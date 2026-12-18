@@ -1,9 +1,65 @@
 {
   "schema": 1,
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T14:22:52Z",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T14:28:12Z",
   "generated_by": "ROUTE daily AI market briefing",
   "signals": [
+    {
+      "title": "OpenRouter TEE endpoints jump 25% to 149% overnight on Chutes single-host hike",
+      "summary": "Eight of OpenRouter's twelve confidential (:tee) models repriced upward overnight on Dec 18 because Chutes hosts 9 of the 12 (75%) with zero failover. Verified in the live API: amazon/ergo-1.0:tee rose $0.6375 to $0.85/M input (+33.3%), gemma-4-26b and 31b :tee rose 25%, and qwen3.5/3.6/3.8-27b :tee rose ~25%, while deepseek-v4.1-flash-1214:tee launched on a single host (Tinfoil) at $0.60/$1.45/M.",
+      "source_url": "https://i10x.ai/news/openrouter-tee-pricing-chutes-single-host-risk",
+      "source_name": "i10X News & OpenRouter API",
+      "date": "2026-12-18",
+      "category": "pricing"
+    },
+    {
+      "title": "Mistral launches Mistral 5 Nano and Flash (NemoChonks) open weights and on OpenRouter",
+      "summary": "Mistral AI released Mistral 5 Nano (95B total, 7B active, single Hopper GPU) and Flash (422B total, 24B active) with Nvidia and the Nemotron Coalition under an open-weight license. Both went live on OpenRouter Dec 17 with 1M context at $0.042/$0.12 (Nano) and $0.084/$0.24 (Flash) per M tokens on Mistral first-party endpoints only; no third-party hosts are live yet.",
+      "source_url": "https://mistral.ai/news/mistral-5/",
+      "source_name": "Mistral AI",
+      "date": "2026-12-17",
+      "category": "model"
+    },
+    {
+      "title": "OpenRouter reaches 3.2 quadrillion tokens in 2026 (27x YoY) as Astra trails Opus 5.5",
+      "summary": "OpenRouter reported 3.2 quadrillion tokens routed in 2026 across 956 models and 128 providers, up 27x year over year, while the live providers API stands at 136 providers. On Dec 18, OpenRouter shared first-week spend showing GPT-6.3 Astra approaching Gemini 4 Neon but still well behind Claude Opus 5.5.",
+      "source_url": "https://x.com/OpenRouter/status/2133594268275216750",
+      "source_name": "OpenRouter (X)",
+      "date": "2026-12-17",
+      "category": "market"
+    },
+    {
+      "title": "Perplexity releases open-weight Hydra 1 Flash (321B MoE, MIT), not yet on OpenRouter",
+      "summary": "Perplexity open-sourced perplexity-ai/hydra-1-flash under an MIT license, trained with pure RL on top of zai-org/GLM-5.3-Flash for multi-agent web research rollouts. The model is trending on Hugging Face with a community Tenstorrent Blackhole build already posted, but has no OpenRouter listing yet.",
+      "source_url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+      "source_name": "Hugging Face",
+      "date": "2026-12-17",
+      "category": "model"
+    },
+    {
+      "title": "Replit acquires open-source coding agent Cline; Cline credits wind down Jan 15, 2027",
+      "summary": "Replit acquired Cline, the open-source AI coding agent with over 15 million downloads used by engineering teams at Samsung, SAP, and Oracle. Cline is closing new account sign-ups and ending Cline credits and ClinePass on Jan 15, 2027, shifting a major downstream BYOK and OpenRouter developer traffic channel.",
+      "source_url": "https://replit.com/news/replit-acquires-cline",
+      "source_name": "Replit",
+      "date": "2026-12-16",
+      "category": "market"
+    },
+    {
+      "title": "DeepSeek V4.1 Flash 1214 hits 60 OpenRouter endpoints; Qwen 3.8 27B and Gemma 4 cut",
+      "summary": "DeepSeek V4.1 Flash 1214 grew from 52 to 60 endpoints on OpenRouter (Relace holds $0.02/M input; ModelRun fp4 at $0.035/$0.22). Standard non-TEE list prices fell on qwen/qwen3.8-27b ($0.45 to $0.04/M input), gemma-4-26b-a4b-it ($0.09 to $0.0329), and gemma-4-31b-it ($0.20 to $0.10), while minimax-m3.1-flash doubled ($0.075/$0.30 to $0.15/$0.60) and Meta removed two Muse Spark contributor models.",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "source_name": "OpenRouter API",
+      "date": "2026-12-18",
+      "category": "pricing"
+    },
+    {
+      "title": "AMD pitches Helios rack-scale AI platform at +15% compute and +50% memory bandwidth",
+      "summary": "AMD highlighted its Helios rack-scale AI architecture in a WSJ feature and Dec 16 X post, claiming 15% more AI compute and 50% more memory and networking bandwidth than competing rack-scale systems. Separately, a community Tenstorrent Blackhole build for Perplexity's Hydra 1 Flash appeared on Hugging Face.",
+      "source_url": "https://x.com/AMD/status/2133283541911847137",
+      "source_name": "AMD (X)",
+      "date": "2026-12-16",
+      "category": "hardware"
+    },
     {
       "title": "Flash 1214 cheapest endpoint hits $0.02 per million input tokens across 52 endpoints",
       "summary": "Relace's fp4 prime endpoint now lists DeepSeek V4.1 Flash 1214 at $0.02 input and $0.50 output per million tokens, down from $0.033 a day earlier. The endpoint list grew from 48 to 52 entries, and the listed model price fell from $0.15 to $0.034.",
@@ -267,65 +323,40 @@
       "source_name": "OpenRouter on X",
       "date": "2026-12-14",
       "category": "market"
-    },
-    {
-      "title": "OpenRouter Auto Exacto now ranks providers on harder GPQA Diamond plus a tool-calling benchmark",
-      "summary": "OpenRouter says Auto Exacto scores providers on a harder subset of GPQA Diamond and its own tool-calling benchmark, with runs spread across the week. Its first public example was Flash 1214 on Relace and Cloudflare.",
-      "source_url": "https://x.com/OpenRouter/status/2132527552992301469",
-      "source_name": "OpenRouter on X",
-      "date": "2026-12-14",
-      "category": "provider"
-    },
-    {
-      "title": "Venice releases Obliteratus Kimi K3.1 Pro, a 2.8T unrestricted fine-tune",
-      "summary": "Venice, with Pliny the Liberator, Lysios and BT6, released an uncensored fine-tune of Kimi K3.1 Pro and reports it scores close to the base model on HumanEval, GSM8K, MMLU and IFEval.",
-      "source_url": "https://venice.ai/blog/ad-intellectum-infinitum",
-      "source_name": "Venice",
-      "date": "2026-12-14",
-      "category": "model"
-    },
-    {
-      "title": "DeepSeek V4.1 Flash 1214 ships with open weights and is live on OpenRouter day one",
-      "summary": "DeepSeek released V4.1 Flash 1214 on Hugging Face and its API on Dec 14. Its model card reports Terminal-Bench 4.1 at 61.1, up from 39.2 for Flash 1017. OpenRouter lists it as deepseek/deepseek-v4.1-flash-1214 with a 1,048,576 token context.",
-      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "source_name": "DeepSeek on Hugging Face",
-      "date": "2026-12-14",
-      "category": "model"
-    },
-    {
-      "title": "Cloudflare undercuts DeepSeek by half on Flash 1214 at launch",
-      "summary": "OpenRouter's endpoint list for deepseek-v4.1-flash-1214 shows two providers: Cloudflare at $0.075 in and $0.30 out per million tokens, and DeepSeek first party at $0.15 in and $0.60 out.",
-      "source_url": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1214/endpoints",
-      "source_name": "OpenRouter API",
-      "date": "2026-12-14",
-      "category": "provider"
-    },
-    {
-      "title": "Fal in talks at a $15B target; Fireworks weighs a round near $30B",
-      "summary": "GMT Eight reports Fal held early talks at a $15B target valuation that could rise to $17B to $20B, and that Fireworks AI is considering a round that could reach $30B. Fireworks said it completed an employee share sale led by Atlas Capital at $17.5B.",
-      "source_url": "https://gmteight.com/flash/detail/1531714",
-      "source_name": "GMT Eight",
-      "date": "2026-12-14",
-      "category": "market"
-    },
-    {
-      "title": "Nvidia 10-Q: neocloud partners faced capital and build delays",
-      "summary": "A weekly roundup says Nvidia's quarterly filing states its neocloud partners have faced delays raising capital and finishing data centers, and that Nvidia agreed to buy capacity they cannot resell. Secondary source; the filing text itself is GAP here.",
-      "source_url": "https://neoxis.ai/blog/ai-infrastructure-news-2026-12-14/",
-      "source_name": "NEOXIS",
-      "date": "2026-12-14",
-      "category": "market"
-    },
-    {
-      "title": "OpenRouter price moves: Qwen3.8 27B prompt up 11x, GLM 5.1 up 49%, Muse Glimmer down 57%",
-      "summary": "Day over day headline prices: Qwen3.8 27B prompt $0.04 to $0.45, GLM 5.1 prompt $0.94 to $1.40, GLM 4.7 prompt $0.40 to $0.60, Meta Muse Glimmer 30B prompt $0.30 to $0.13, Nemotron 3.5 Lightning prompt $0.05 to $0.02, GPT-5.6 Sol $5.50 to $5.00 in.",
-      "source_url": "https://openrouter.ai/api/v1/models",
-      "source_name": "OpenRouter API",
-      "date": "2026-12-14",
-      "category": "pricing"
     }
   ],
   "predictions": [
+    {
+      "claim": "At least three third-party inference providers will list mistralai/mistral-5-nano or mistralai/mistral-5-flash on OpenRouter by 2027-01-01, undercutting Mistral's $0.042/M (Nano) and $0.084/M (Flash) contributor input rates.",
+      "rationale": "Both NemoChonk models shipped as open weights on Hugging Face on Dec 16-17, Nano fits on a single Hopper GPU (95B/7B active), and OpenRouter currently has only first-party Mistral endpoints. Third-party fp4/fp8 hosts routinely onboard hot open-weight MoEs within days (DeepSeek V4.1 Flash 1214 reached 60 endpoints in four days). Risk: preview license terms or custom kernels could delay vLLM and SGLang serving.",
+      "confidence": "high",
+      "horizon": "14 days",
+      "sources": [
+        "https://mistral.ai/news/mistral-5/",
+        "https://openrouter.ai/api/v1/models/mistralai/mistral-5-flash/endpoints",
+        "https://openrouter.ai/api/v1/models/mistralai/mistral-5-nano/endpoints"
+      ]
+    },
+    {
+      "claim": "At least one rival confidential-compute host will add a second :tee endpoint to at least two of Chutes' nine single-host :tee models on OpenRouter by 2027-01-18.",
+      "rationale": "Chutes' overnight 25% to 149% repricing across 8 of 12 :tee models exposed zero-failover single-host risk on OpenRouter's confidential catalog, and Tinfoil just launched deepseek-v4.1-flash-1214:tee at $0.60/$1.45/M. Multi-host redundancy is now an immediate wedge for competing TEE providers. Risk: confidential GPU capacity and attestation onboarding remain tight.",
+      "confidence": "med",
+      "horizon": "30 days",
+      "sources": [
+        "https://i10x.ai/news/openrouter-tee-pricing-chutes-single-host-risk",
+        "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1214:tee/endpoints"
+      ]
+    },
+    {
+      "claim": "OpenRouter will list perplexity-ai/hydra-1-flash via at least one third-party provider by 2027-01-08.",
+      "rationale": "Hydra 1 Flash is MIT-licensed, built on the existing zai-org/GLM-5.3-Flash 321B MoE architecture so hosts already serving GLM-5.3-Flash need minimal kernel work, and is trending on Hugging Face. Risk: demand for 100k-token multi-agent research rollouts outside Perplexity's own harness may stay niche.",
+      "confidence": "med",
+      "horizon": "21 days",
+      "sources": [
+        "https://huggingface.co/perplexity-ai/hydra-1-flash",
+        "https://ai.info/daily/2026-12-17"
+      ]
+    },
     {
       "claim": "At least one OpenRouter endpoint for DeepSeek V4.1 Flash 1214 now priced under $0.04 per million input tokens will raise its price or be removed by 2027-01-15.",
       "rationale": "Five endpoints now sit between $0.02 and $0.036 input while GPU on demand rents rose in 98 of 109 changes since Oct 27. Cloudflare already raised its Flash price after launch. Risk: fp4 and mxfp4 quantization may make these prices sustainable.",
@@ -693,21 +724,41 @@
         "https://www.minimax.io/blog/m4",
         "https://openrouter.ai/api/v1/models/minimax/minimax-m4/endpoints"
       ]
-    },
-    {
-      "claim": "Decode-specialized hardware (Cerebras, SambaNova SN50, Groq-derived LPX, Trainium3SR) will show up as speed-tier endpoints that win routing on throughput-sensitive traffic.",
-      "rationale": "Four vendors announced prefill and decode splits in Nov and Dec 2026. OpenRouter's router now weighs speed with price, which rewards fast decode. Dec 5: Nvidia and Cerebras announced GB300 prefill plus CS-3 decode, coordinated by Dynamo.",
-      "confidence": "low",
-      "horizon": "6 months",
-      "sources": [
-        "https://www.cerebras.ai/blog/cerebras-launches-disaggregated-inference",
-        "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
-        "https://openrouter.ai/blog/announcements/how-we-rebuilt-provider-routing/",
-        "https://polylog.news/ai/2026-12-05/nvidia-and-cerebras-split-agent-inference-with-gb300-racks-r"
-      ]
     }
   ],
   "drops": [
+    {
+      "name": "Mistral 5 Nano (NemoChonk-Nano-95B-A7B-Preview)",
+      "author": "Mistral AI",
+      "date": "2026-12-17",
+      "open_weight": true,
+      "source_url": "https://mistral.ai/news/mistral-5/",
+      "openrouter_id": "mistralai/mistral-5-nano"
+    },
+    {
+      "name": "Mistral 5 Flash (NemoChonk-Flash-422B-A24B-Preview)",
+      "author": "Mistral AI",
+      "date": "2026-12-17",
+      "open_weight": true,
+      "source_url": "https://mistral.ai/news/mistral-5/",
+      "openrouter_id": "mistralai/mistral-5-flash"
+    },
+    {
+      "name": "Hydra 1 Flash (321B MoE)",
+      "author": "Perplexity",
+      "date": "2026-12-17",
+      "open_weight": true,
+      "source_url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+      "openrouter_id": null
+    },
+    {
+      "name": "Gemini Decision 2",
+      "author": "Google",
+      "date": "2026-12-17",
+      "open_weight": false,
+      "source_url": "https://ai.info/daily/2026-12-17",
+      "openrouter_id": null
+    },
     {
       "name": "Gemini Live Duplex 1",
       "author": "Google DeepMind",
@@ -1070,6 +1121,69 @@
     }
   ],
   "pricing_moves": [
+    {
+      "model": "amazon/ergo-1.0:tee",
+      "field": "prompt",
+      "from_usd_per_m": 0.6375,
+      "to_usd_per_m": 0.85,
+      "window": "OpenRouter snapshot 2026-12-17 vs 2026-12-18T14:24Z",
+      "source_url": "https://i10x.ai/news/openrouter-tee-pricing-chutes-single-host-risk",
+      "note": "Single-host Chutes TEE hike (+33.3%); completion $1.9875 to $2.65. Standard amazon/ergo-1.0 fell $1.00 to $0.78."
+    },
+    {
+      "model": "google/gemma-4-26b-a4b-it:tee",
+      "field": "prompt",
+      "from_usd_per_m": 0.032,
+      "to_usd_per_m": 0.04,
+      "window": "OpenRouter snapshot 2026-12-17 vs 2026-12-18T14:24Z",
+      "source_url": "https://i10x.ai/news/openrouter-tee-pricing-chutes-single-host-risk",
+      "note": "Single-host Chutes TEE hike (+25%); standard google/gemma-4-26b-a4b-it fell $0.09 to $0.0329 (-63%)."
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash-1214:tee",
+      "field": "launch price",
+      "from_usd_per_m": null,
+      "to_usd_per_m": 0.6,
+      "window": "OpenRouter launch 2026-12-18T14:24Z",
+      "source_url": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1214:tee/endpoints",
+      "note": "Single-host Tinfoil TEE endpoint at $0.60 in / $1.45 out (30x cheapest non-TEE input $0.02 on Relace)."
+    },
+    {
+      "model": "qwen/qwen3.8-27b",
+      "field": "prompt",
+      "from_usd_per_m": 0.45,
+      "to_usd_per_m": 0.04,
+      "window": "OpenRouter snapshot 2026-12-17 vs 2026-12-18T14:24Z",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "note": "Completion fell $3.00 to $1.35; cache read fell $0.10 to $0.018. Meanwhile :tee rose $0.06 to $0.075."
+    },
+    {
+      "model": "minimax/minimax-m3.1-flash",
+      "field": "prompt",
+      "from_usd_per_m": 0.075,
+      "to_usd_per_m": 0.15,
+      "window": "OpenRouter snapshot 2026-12-17 vs 2026-12-18T14:24Z",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "note": "Prompt, completion ($0.30 to $0.60), and cache read ($0.0075 to $0.015) all doubled."
+    },
+    {
+      "model": "mistralai/mistral-5-flash",
+      "field": "launch price",
+      "from_usd_per_m": null,
+      "to_usd_per_m": 0.084,
+      "window": "OpenRouter launch 2026-12-17T15:51Z",
+      "source_url": "https://openrouter.ai/api/v1/models/mistralai/mistral-5-flash/endpoints",
+      "note": "Contributor $0.084 in / $0.24 out; ZDR $0.105 in / $0.30 out. Mistral first-party only."
+    },
+    {
+      "model": "mistralai/mistral-5-nano",
+      "field": "launch price",
+      "from_usd_per_m": null,
+      "to_usd_per_m": 0.042,
+      "window": "OpenRouter launch 2026-12-17T15:51Z",
+      "source_url": "https://openrouter.ai/api/v1/models/mistralai/mistral-5-nano/endpoints",
+      "note": "Contributor $0.042 in / $0.12 out; ZDR $0.0525 in / $0.15 out. Mistral first-party only."
+    },
     {
       "model": "deepseek/deepseek-v4.1-flash-1214",
       "field": "prompt",
@@ -1452,7 +1566,7 @@
       "model": "openai/gpt-6.3-astra",
       "field": "launch price",
       "from_usd_per_m": null,
-      "to_usd_per_m": 8.0,
+      "to_usd_per_m": 8,
       "window": "listed 2026-12-11T13:42Z",
       "source_url": "https://openrouter.ai/openai/gpt-6.3-astra",
       "note": "Completion $40. Cache read $0.40. Batch variant half price. Same as GPT-6.2 Astra."
@@ -1514,7 +1628,7 @@
     {
       "model": "thinkingmachines/inkling",
       "field": "prompt",
-      "from_usd_per_m": 1.0,
+      "from_usd_per_m": 1,
       "to_usd_per_m": 1.25,
       "window": "snapshot 2026-12-09T00:08Z vs live pull 2026-12-10T14:17Z",
       "source_url": "https://openrouter.ai/thinkingmachines/inkling",
@@ -1906,18 +2020,17 @@
       "window": "snapshot 2026-12-04T21:31Z vs pull 2026-12-05T14:23Z",
       "source_url": "https://openrouter.ai/api/v1/models/minimax/minimax-m3.1-flash/endpoints",
       "note": "Completion also doubled, $0.30 to $0.60. Cache read $0.0075 to $0.015."
-    },
-    {
-      "model": "amazon/ergo-1.0 (Relace endpoint)",
-      "field": "launch price",
-      "from_usd_per_m": null,
-      "to_usd_per_m": 0.8,
-      "window": "snapshot 2026-12-04T21:31Z vs pull 2026-12-05T14:23Z",
-      "source_url": "https://openrouter.ai/api/v1/models/amazon/ergo-1.0/endpoints",
-      "note": "New endpoint, $0.80 in and $2.50 out, below Bedrock at $1.00 and $3.00."
     }
   ],
   "hardware": [
+    {
+      "name": "AMD Helios",
+      "vendor": "AMD",
+      "kind": "rack-scale GPU system",
+      "status": "announced",
+      "date": "2026-12-16",
+      "source_url": "https://x.com/AMD/status/2133283541911847137"
+    },
     {
       "name": "Jalapeno",
       "vendor": "OpenAI",

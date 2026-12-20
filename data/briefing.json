@@ -1,9 +1,49 @@
 {
   "schema": 1,
   "date": "2026-12-20",
-  "generated_at": "2026-12-20T14:17:43Z",
-  "generated_by": "ROUTE daily AI market briefing",
+  "generated_at": "2026-12-20T22:43:21Z",
+  "generated_by": "ROUTE weekly AI market briefing",
   "signals": [
+    {
+      "title": "OpenRouter adds 6 providers in 7 days, reaching 136 providers and 479 models",
+      "summary": "Between Dec 13 and Dec 20, OpenRouter's public API grew from 130 to 136 providers (+6: Inworld, Juice, Ornn, Reflection, Subquadratic, Tinfoil) and from 466 to 479 models (+22 added, 9 removed). Weekly catalog additions include Gemini Helium, Meta Muse Glimmer 1.5, Mistral 5 Nano and Flash, DeepSeek V4.1 Flash 1214, and Prime Intellect INTELLECT-4.",
+      "source_url": "https://openrouter.ai/api/v1/providers",
+      "source_name": "OpenRouter API",
+      "date": "2026-12-20",
+      "category": "provider"
+    },
+    {
+      "title": "Open-weight API prices fall 58% to 75% in 7 days on Beam 1.0, Ling 3.1 Flash, and Nemotron 3.5",
+      "summary": "Comparing OpenRouter's Dec 13 and Dec 20 snapshots shows sharp 7-day price drops: reflection/beam-1.0-501b-a23b fell 58.3% on prompt ($0.30 to $0.125/M) and 60.0% on completion ($1.00 to $0.40/M), inclusionai/ling-3.1-flash fell 75.0% ($0.30/$0.90 to $0.075/$0.225/M), and nvidia/nemotron-3.5-lightning prompt fell 60.0% ($0.05 to $0.02/M). DeepSeek V4.1 Flash 1214 batch completion also dropped 41.0% on Dec 20 ($0.20 to $0.118/M).",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "source_name": "OpenRouter API",
+      "date": "2026-12-20",
+      "category": "pricing"
+    },
+    {
+      "title": "NVIDIA releases Nemotron-Labs Cascade-3-30B-A3B open-weight agentic coding MoE",
+      "summary": "NVIDIA published Nemotron-Labs-Cascade-3-30B-A3B (30B total, 3B active parameters, OpenMDW-1.1 license) on Hugging Face, trained across nearly 1M agentic coding environments for SWE, terminal use, and front-end tasks. It is trending on Hugging Face with 407 likes and 4,868 downloads and is not yet listed on OpenRouter.",
+      "source_url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "source_name": "Hugging Face",
+      "date": "2026-12-18",
+      "category": "model"
+    },
+    {
+      "title": "Celeris 1.1 Decision launches on OpenRouter at ~61 ms latency for agent routing",
+      "summary": "OpenRouter added Celeris 1.1 Decision, a specialized decision model for fast agent tool selection and action approval. Artificial Analysis testing measured answer latency at about 61 ms.",
+      "source_url": "https://x.com/OpenRouter/status/2134043463872389563",
+      "source_name": "OpenRouter on X",
+      "date": "2026-12-18",
+      "category": "model"
+    },
+    {
+      "title": "Vantage launches LLM Token Allocation integration for OpenRouter FinOps",
+      "summary": "OpenRouter partnered with cloud cost platform Vantage to launch LLM Token Allocation for OpenRouter, enabling enterprise teams to track and allocate OpenRouter token spend by team and workload.",
+      "source_url": "https://x.com/OpenRouter/status/2133982427290984929",
+      "source_name": "OpenRouter on X",
+      "date": "2026-12-18",
+      "category": "provider"
+    },
     {
       "title": "OpenRouter MCP adds Async Tasks for non-blocking media and batch calls",
       "summary": "OpenRouter announced on Dec 19 that OpenRouter MCP now supports MCP Async Tasks with zero config changes. generate-image, generate-speech, generate-video, and send-batch now return a task handle immediately (resultType: 'task') instead of holding an open HTTP connection or timing out.",
@@ -283,49 +323,19 @@
       "source_name": "OpenRouter on X",
       "date": "2026-12-16",
       "category": "model"
-    },
-    {
-      "title": "Baird downgrades Nebius to Neutral and cuts target to $110 from $200",
-      "summary": "Baird moved Nebius from Outperform to Neutral. Stocktwits reports the call centers on a potential funding challenge that could affect 2027 plans.",
-      "source_url": "https://stocktwits.com/news-articles/markets/equity/nebius-stock-downgraded-on-potential-funding-challenge-that-could-impact-2027-plans-baird-slashes-price-target-by-45/cNdGI2URaT4",
-      "source_name": "Stocktwits",
-      "date": "2026-12-16",
-      "category": "market"
-    },
-    {
-      "title": "Thinking Machines halves Inkling 2 Small on OpenRouter",
-      "summary": "The listed price fell from $0.30 in and $1.00 out to $0.15 in and $0.50 out per million tokens between the Dec 15 and Dec 16 pulls.",
-      "source_url": "https://openrouter.ai/api/v1/models",
-      "source_name": "OpenRouter API",
-      "date": "2026-12-16",
-      "category": "pricing"
-    },
-    {
-      "title": "OpenRouter opens realtime audio in alpha: 12 models from 7 labs on one WebSocket",
-      "summary": "OpenRouter launched realtime voice in alpha with 12 realtime models from 7 labs, including OpenAI GPT Realtime 2.1 and GPT-Live 1, Google Gemini 3.8 Live and xAI Grok Voice, through one WebSocket endpoint.",
-      "source_url": "https://x.com/OpenRouter/status/2132870558669005023",
-      "source_name": "OpenRouter on X",
-      "date": "2026-12-15",
-      "category": "provider"
-    },
-    {
-      "title": "OpenRouter Decisions API goes v1 and absorbs Extractions",
-      "summary": "Decisions and Extractions are now one endpoint. One request to /api/v1/decisions can judge a document and pull typed values from it in one generation and on one bill.",
-      "source_url": "https://x.com/OpenRouter/status/2132941470579728589",
-      "source_name": "OpenRouter on X",
-      "date": "2026-12-15",
-      "category": "provider"
-    },
-    {
-      "title": "Google ships Gemini Decision 2 at $0.10 per million input tokens and $0 output",
-      "summary": "Gemini Decision 2 returns option probabilities instead of text, takes text, image, audio, video and PDF, and is live in the Decisions API and Google AI Studio. Google says it is frontier on the Artificial Analysis Decision Index, up 13 points.",
-      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "source_name": "Google",
-      "date": "2026-12-15",
-      "category": "model"
     }
   ],
   "predictions": [
+    {
+      "claim": "NVIDIA Nemotron-Labs Cascade-3-30B-A3B will be listed on OpenRouter by at least 2 third-party inference providers by 2027-01-03.",
+      "rationale": "The 30B/3B MoE model is open-weight (OpenMDW-1.1), uses the existing nemotron_h architecture already served by OpenRouter providers for Nemotron-3-Nano-30B-A3B, and is trending on Hugging Face for agentic coding.",
+      "confidence": "high",
+      "horizon": "14 days",
+      "sources": [
+        "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+        "https://openrouter.ai/api/v1/models"
+      ]
+    },
     {
       "claim": "Meta Muse Glimmer 1.5 (meta/muse-glimmer-1.5) will expand from its current 2 OpenRouter providers (DeepInfra, Inworld) to 6 or more and drop below $0.15/M input by 2027-01-02.",
       "rationale": "As of Dec 20 the model still has only 2 OpenRouter endpoints at $0.30/$1.20/M, but vLLM shipped Day-0 NVIDIA and AMD ROCm images plus DFlash2 speculative decoding (4.5 to 5 tokens/step) on Dec 19, lowering onboarding and serving cost for third-party hosts.",
@@ -416,25 +426,6 @@
       ]
     },
     {
-      "claim": "OpenRouter will list Gemini Live 1 or Gemini Live Duplex 1 by 2027-01-15.",
-      "rationale": "OpenRouter opened realtime audio in alpha on Dec 15 with Gemini 3.8 Live, and listed Lyria 4 within a day of release. Google says Gemini Live 1 is its production voice agent model. Risk: Duplex is v1beta in a new Live Interactions API.",
-      "confidence": "med",
-      "horizon": "4 weeks",
-      "sources": [
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-        "https://x.com/OpenRouter/status/2132870558669005023"
-      ]
-    },
-    {
-      "claim": "At least one of Nebius, CoreWeave, DigitalOcean, BaseTen or Together will cut its Beam 1.0 input price on OpenRouter to $0.15 per million or less by 2027-01-15.",
-      "rationale": "Reflection cut its own endpoint to $0.125 input, half of the next cheapest host. Third party hosts must match or lose routed traffic to the lab. Risk: Reflection may be subsidizing a launch window.",
-      "confidence": "med",
-      "horizon": "4 weeks",
-      "sources": [
-        "https://openrouter.ai/api/v1/models/reflection/beam-1.0-501b-a23b/endpoints"
-      ]
-    },
-    {
       "claim": "Ornn will have at least one active model on OpenRouter by 2027-01-31.",
       "rationale": "Ornn appeared in the providers API on Dec 17 with a BYOK option but no active models. Providers usually list with models attached. Risk: Ornn's core business is market data, so the listing may be for something else.",
       "confidence": "low",
@@ -465,6 +456,14 @@
     }
   ],
   "drops": [
+    {
+      "name": "Nemotron-Labs Cascade-3-30B-A3B",
+      "author": "NVIDIA",
+      "date": "2026-12-18",
+      "open_weight": true,
+      "source_url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "openrouter_id": null
+    },
     {
       "name": "SmolSwarm-9B",
       "author": "Hugging Face",
@@ -676,6 +675,42 @@
   ],
   "pricing_moves": [
     {
+      "model": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "field": "completion",
+      "from_usd_per_m": 0.2,
+      "to_usd_per_m": 0.118,
+      "window": "2026-12-20T17:50Z -> 2026-12-20T22:40Z",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "note": "-41.0% batch completion price drop on OpenRouter default pricing"
+    },
+    {
+      "model": "reflection/beam-1.0-501b-a23b",
+      "field": "prompt",
+      "from_usd_per_m": 0.3,
+      "to_usd_per_m": 0.125,
+      "window": "2026-12-13T05:17Z -> 2026-12-20T22:40Z",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "note": "-58.3% 7-day prompt price drop (completion also fell 60.0% from $1.00 to $0.40/M)"
+    },
+    {
+      "model": "inclusionai/ling-3.1-flash",
+      "field": "prompt",
+      "from_usd_per_m": 0.3,
+      "to_usd_per_m": 0.075,
+      "window": "2026-12-13T05:17Z -> 2026-12-20T22:40Z",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "note": "-75.0% 7-day drop on both prompt ($0.30 -> $0.075/M) and completion ($0.90 -> $0.225/M)"
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning",
+      "field": "prompt",
+      "from_usd_per_m": 0.05,
+      "to_usd_per_m": 0.02,
+      "window": "2026-12-13T05:17Z -> 2026-12-20T22:40Z",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "note": "-60.0% 7-day prompt price drop"
+    },
+    {
       "model": "minimax/minimax-m3.1-flash",
       "field": "prompt",
       "from_usd_per_m": 0.075,
@@ -688,7 +723,7 @@
       "model": "amazon/ergo-1.0",
       "field": "prompt",
       "from_usd_per_m": 0.78,
-      "to_usd_per_m": 1.0,
+      "to_usd_per_m": 1,
       "window": "2026-12-19T17:40:57Z -> 2026-12-20T14:13:00Z",
       "source_url": "https://openrouter.ai/api/v1/models",
       "note": "Default price rose +28.2% to match Bedrock/Wafer/AkashML; completion also moved $2.34 -> $3.00/M. Chutes ($0.85/M) and Doubleword ($0.90/M) remain below default."
@@ -908,33 +943,6 @@
       "window": "OpenRouter snapshot 2026-12-15T14:17Z vs 2026-12-16T14:30Z",
       "source_url": "https://openrouter.ai/api/v1/models",
       "note": "Completion $0.04 to $0.12. A 3x increase."
-    },
-    {
-      "model": "z-ai/glm-5.3-flash",
-      "field": "prompt",
-      "from_usd_per_m": 0.042,
-      "to_usd_per_m": 0.074,
-      "window": "OpenRouter snapshot 2026-12-15T14:17Z vs 2026-12-16T14:30Z",
-      "source_url": "https://openrouter.ai/api/v1/models",
-      "note": "Completion $0.184 to $0.24; cache read $0.041 to $0.02."
-    },
-    {
-      "model": "meta/muse-ember-1.1",
-      "field": "launch price",
-      "from_usd_per_m": null,
-      "to_usd_per_m": 0.07,
-      "window": "OpenRouter snapshot 2026-12-15T14:17Z vs 2026-12-16T14:30Z",
-      "source_url": "https://openrouter.ai/api/v1/models",
-      "note": "Free variant removed; paid listing at $0.07 in and $0.35 out."
-    },
-    {
-      "model": "deepseek/deepseek-v4.1-flash-1214 (Relace endpoint)",
-      "field": "prompt",
-      "from_usd_per_m": 0.035,
-      "to_usd_per_m": 0.033,
-      "window": "OpenRouter snapshot 2026-12-15T14:17Z vs 2026-12-16T14:30Z",
-      "source_url": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1214/endpoints",
-      "note": "Still the cheapest endpoint."
     }
   ],
   "hardware": [

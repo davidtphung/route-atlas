@@ -1,9 +1,65 @@
 {
   "schema": 1,
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T14:21:36Z",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T14:17:43Z",
   "generated_by": "ROUTE daily AI market briefing",
   "signals": [
+    {
+      "title": "OpenRouter MCP adds Async Tasks for non-blocking media and batch calls",
+      "summary": "OpenRouter announced on Dec 19 that OpenRouter MCP now supports MCP Async Tasks with zero config changes. generate-image, generate-speech, generate-video, and send-batch now return a task handle immediately (resultType: 'task') instead of holding an open HTTP connection or timing out.",
+      "source_url": "https://x.com/OpenRouter/status/2134437387875045552",
+      "source_name": "OpenRouter on X",
+      "date": "2026-12-19",
+      "category": "provider"
+    },
+    {
+      "title": "OpenRouter default prices jump on MiniMax M3.1 Flash (+100%) and Amazon Ergo 1.0 (+28%)",
+      "summary": "Between the Dec 19 (17:40Z) snapshot and Dec 20 (14:13Z), OpenRouter stayed at 479 models and 136 providers, while default prices moved on 4 models: minimax/minimax-m3.1-flash doubled from $0.075/$0.30/M to $0.15/$0.60/M, amazon/ergo-1.0 rose from $0.78/$2.34/M to $1.00/$3.00/M, deepseek/deepseek-v4.1-flash-1017 completion fell 26.5% ($0.40 to $0.294/M), and google/gemma-3-27b-it completion rose from $0.16 to $0.45/M.",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "source_name": "OpenRouter API",
+      "date": "2026-12-20",
+      "category": "pricing"
+    },
+    {
+      "title": "OpenAI models write Etched ASIC inference kernel to 97% of roofline in 28 hours",
+      "summary": "OpenAI and Etched reported that OpenAI models, given only documentation for Etched's unfamiliar architecture, produced a Kimi-K3 Gated MLA kernel at 97% of roofline (>0.999 cosine similarity) in 28 hours. Starting from an already-optimized Kimi-K3 implementation, the models also raised prefill throughput per chip by 14.2% in 30 hours.",
+      "source_url": "https://openai.com/index/faster-inference-with-etched/",
+      "source_name": "OpenAI",
+      "date": "2026-12-18",
+      "category": "hardware"
+    },
+    {
+      "title": "Nvidia requires neoclouds to vet downstream users and report export-control breaches",
+      "summary": "Compliance documents seen by CNBC show Nvidia is asking AI cloud providers to vet companies accessing GPU capacity downstream of direct customers, hand over records on request, and report known or suspected US export-control breaches directly to Nvidia after the Nov 19 remote-access rule. Two sources told CNBC the added checks are expected to delay some Nvidia chip shipments.",
+      "source_url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+      "source_name": "CNBC",
+      "date": "2026-12-18",
+      "category": "policy"
+    },
+    {
+      "title": "SemiAnalysis GDPx: DeepSeek V4.1 Flash 1214 leads open weights at 6.5% and $1.32/task",
+      "summary": "SemiAnalysis reported DeepSeek V4.1 Flash 1214 scored 6.5% on GDPx (up from 5.4% for 1017), overtaking Kimi K3.1 Pro at 6.3% on eval inference run by Modal. At DeepSeek's API pricing it costs about $1.32 per task versus $19.83 for Kimi K3.1 Pro (15x higher).",
+      "source_url": "https://x.com/SemiAnalysis_/status/2134317858188407113",
+      "source_name": "SemiAnalysis on X",
+      "date": "2026-12-19",
+      "category": "market"
+    },
+    {
+      "title": "vLLM ships Day-0 Muse Glimmer 1.5 with DFlash2 and verifies GB200/H200 bitwise parity",
+      "summary": "vLLM published Day-0 Docker images for Meta's 30B Muse Glimmer 1.5 on NVIDIA (including DGX Spark) and AMD ROCm, noting Meta's DFlash2 drafter averages about 4.5 tokens/step on math reasoning and 5 on agentic coding. Separately, vLLM reported NVIDIA and Inferact verified bitwise-identical logits across all 480 full-vocabulary tensors between GB200 and H200 on 552B DeepSeek-V4.1-Flash.",
+      "source_url": "https://x.com/vllm_project/status/2134434815281869118",
+      "source_name": "vLLM on X",
+      "date": "2026-12-19",
+      "category": "provider"
+    },
+    {
+      "title": "Hugging Face releases SmolSwarm-9B for agent teams, cutting output tokens 4.8x on AoPS",
+      "summary": "Hugging Face released weights, data, and code for SmolSwarm-9B, a self-distilled Qwen3.5-9B model for collaborating agent teams (not yet listed on OpenRouter). Hugging Face reports 4 SmolSwarm-9B agents scored 76.0% on AoPS Bench at about 75,600 output tokens per problem versus 74.6% at about 360,000 for 16 original Qwen3.5-9B agents, with no independent replication yet.",
+      "source_url": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B",
+      "source_name": "Hugging Face",
+      "date": "2026-12-19",
+      "category": "model"
+    },
     {
       "title": "Google launches Gemini Helium on OpenRouter at $1.50/$7.50/M with 40%+ fewer output tokens",
       "summary": "Google DeepMind released Gemini Helium on Dec 18 for high-volume workflows and parallel subagents, reporting over 40% fewer output tokens than Gemini 4 Hydrogen, up to 30% lower live coding costs, and up to 2x faster coding turns at xhigh. Live on OpenRouter (google/gemini-helium, :batch, ~google/gemini-helium-latest) with 1M context at $1.50/$7.50/M standard, $0.75/$3.75/M flex/batch, and $2.70/$13.50/M priority across 5 Google AI Studio and Vertex endpoints.",
@@ -267,73 +323,35 @@
       "source_name": "Google",
       "date": "2026-12-15",
       "category": "model"
-    },
-    {
-      "title": "NVIDIA releases open Nemotron 3.5 Decision 8B",
-      "summary": "An open 8B model that outputs choice probabilities in one forward pass, under OpenMDW 1.1, with NVFP4 and BF16 packages on Hugging Face and an NVIDIA NIM.",
-      "source_url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
-      "source_name": "NVIDIA Technical Blog",
-      "date": "2026-12-15",
-      "category": "model"
-    },
-    {
-      "title": "Nvidia closes at $119.18, lowest close since May 2025",
-      "summary": "CNBC reports Nvidia fell 3.6% on Dec 15 as the boost from Jensen Huang's return as CEO faded.",
-      "source_url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-      "source_name": "CNBC",
-      "date": "2026-12-15",
-      "category": "market"
-    },
-    {
-      "title": "Qwen3.8 Flash Next lands on OpenRouter at $0.15 in and $0.50 out",
-      "summary": "The open-weight multimodal model Alibaba released in August, an early preview of the Qwen4 architecture, is now listed with a 262K context.",
-      "source_url": "https://openrouter.ai/api/v1/models",
-      "source_name": "OpenRouter API",
-      "date": "2026-12-15",
-      "category": "model"
-    },
-    {
-      "title": "Flash 1214 goes from 2 to 32 OpenRouter endpoints in one day",
-      "summary": "The endpoint list grew from 2 (Cloudflare, DeepSeek) on Dec 14 to 32 on Dec 15. Relace is cheapest at $0.035 in and $0.50 out per million tokens. Cloudflare now lists $0.15 in and $0.60 out, double its launch price of $0.075 and $0.30.",
-      "source_url": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1214/endpoints",
-      "source_name": "OpenRouter API",
-      "date": "2026-12-15",
-      "category": "provider"
-    },
-    {
-      "title": "Nvidia halts China shipments of four export-compliant AI chips",
-      "summary": "Reuters, via CNBC, reports Nvidia told Chinese customers it is suspending shipments of four products including the L20, RTX Pro 5000 and RTX Pro 6000D, and cancelled planned December shipments of the RTX Pro 5500. Nvidia did not comment.",
-      "source_url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
-      "source_name": "CNBC (Reuters)",
-      "date": "2026-12-15",
-      "category": "hardware"
-    },
-    {
-      "title": "Nvidia gives Amazon up to a year to pay for AI chips",
-      "summary": "The Financial Times, via Reuters, reports Nvidia gave Amazon up to a year to pay for tens of billions of dollars of AI chips, citing people familiar with the deal.",
-      "source_url": "https://www.investing.com/news/stock-market-news/nvidia-offers-amazon-up-to-a-year-to-pay-for-ai-chips-ft-reports-5086412",
-      "source_name": "Reuters via Investing.com",
-      "date": "2026-12-15",
-      "category": "market"
-    },
-    {
-      "title": "Nscale seeks an Nvidia loan guarantee to restart its West Virginia build",
-      "summary": "The New York Times reports Nscale is in talks with Nvidia about a financial guarantee to secure loans for the paused West Virginia project meant to serve Anthropic. It cites higher debt costs and a second Fed rate hike this year.",
-      "source_url": "https://indianexpress.com/article/technology/artificial-intelligence/the-deepening-challenges-facing-ai-data-centre-companies-11006105/",
-      "source_name": "The Indian Express (New York Times)",
-      "date": "2026-12-15",
-      "category": "market"
     }
   ],
   "predictions": [
     {
-      "claim": "Meta Muse Glimmer 1.5 (meta/muse-glimmer-1.5) will expand from 2 OpenRouter providers to 6 or more and drop below $0.15/M input within 14 days.",
-      "rationale": "At 30B parameters under Apache 2.0 with a score of 31 on Artificial Analysis Intelligence Index v5.1 (7 points above Qwen4 35B A3B), Muse Glimmer 1.5 fits on a single GPU and is inexpensive to serve at FP4/FP8. OpenRouter's Dec 18 pricing data shows third-party inference clouds aggressively undercut initial pricing on popular open-weight drops once multiple hosts onboard.",
+      "claim": "Meta Muse Glimmer 1.5 (meta/muse-glimmer-1.5) will expand from its current 2 OpenRouter providers (DeepInfra, Inworld) to 6 or more and drop below $0.15/M input by 2027-01-02.",
+      "rationale": "As of Dec 20 the model still has only 2 OpenRouter endpoints at $0.30/$1.20/M, but vLLM shipped Day-0 NVIDIA and AMD ROCm images plus DFlash2 speculative decoding (4.5 to 5 tokens/step) on Dec 19, lowering onboarding and serving cost for third-party hosts.",
       "confidence": "high",
       "horizon": "14 days",
       "sources": [
-        "https://artificialanalysis.ai/articles/meta-muse-glimmer-1.5",
-        "https://x.com/OpenRouter/status/2133996978984083925"
+        "https://openrouter.ai/api/v1/models/meta/muse-glimmer-1.5/endpoints",
+        "https://x.com/vllm_project/status/2134434815281869118"
+      ]
+    },
+    {
+      "claim": "At least one non-Nvidia inference ASIC vendor (Etched, Groq, Cerebras, SambaNova, or Tenstorrent) will publish an LLM-authored kernel benchmark or ship Day-0 support for a newly released open-weight MoE model on OpenRouter by 2027-01-19.",
+      "rationale": "OpenAI and Etched showed on Dec 18 that frontier models can take unfamiliar silicon documentation to 97% of roofline in 28 hours, compressing the kernel-engineering lag that has historically kept non-GPU hosts weeks behind on new model drops.",
+      "confidence": "med",
+      "horizon": "30 days",
+      "sources": [
+        "https://openai.com/index/faster-inference-with-etched/"
+      ]
+    },
+    {
+      "claim": "At least two neoclouds or multi-tenant GPU providers will tighten downstream reseller KYC terms or cite Nvidia export-control checks as a capacity ramp delay by 2027-01-19.",
+      "rationale": "CNBC reported on Dec 18 that Nvidia is requiring neoclouds to vet downstream users continuously and report suspected export breaches, with two sources expecting shipment delays; this directly affects GPU-backed OpenRouter supply ramps.",
+      "confidence": "med",
+      "horizon": "30 days",
+      "sources": [
+        "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
       ]
     },
     {
@@ -444,39 +462,17 @@
         "https://x.com/OpenRouter/status/2132941470579728589",
         "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
       ]
-    },
-    {
-      "claim": "At least one more sell-side firm will downgrade CoreWeave or Nebius citing financing risk by 2027-01-15.",
-      "rationale": "Baird cut Nebius on funding risk for 2027 plans, Seeking Alpha analysts hold Sell on both, and Nvidia closed at its lowest since May 2025 as neocloud financing worries grow.",
-      "confidence": "med",
-      "horizon": "30 days",
-      "sources": [
-        "https://stocktwits.com/news-articles/markets/equity/nebius-stock-downgraded-on-potential-funding-challenge-that-could-impact-2027-plans-baird-slashes-price-target-by-45/cNdGI2URaT4",
-        "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"
-      ]
-    },
-    {
-      "claim": "DeepSeek V4.1 Flash 1214 will appear in OpenRouter's top 5 models by weekly tokens by 2026-12-29.",
-      "rationale": "It did 2T tokens in 12 hours, 5x any prior paid launch, and reached 32 endpoints in a day with prompt prices as low as $0.035 per million.",
-      "confidence": "med",
-      "horizon": "14 days",
-      "sources": [
-        "https://x.com/OpenRouter/status/2132640669696966908",
-        "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1214/endpoints"
-      ]
-    },
-    {
-      "claim": "At least one more neocloud or inference cloud will announce Nvidia-backed financing, a loan guarantee or extended payment terms by 2027-01-31.",
-      "rationale": "Nvidia gave Amazon up to a year to pay, and Nscale is negotiating a loan guarantee while neocloud debt costs rise.",
-      "confidence": "med",
-      "horizon": "7 weeks",
-      "sources": [
-        "https://www.investing.com/news/stock-market-news/nvidia-offers-amazon-up-to-a-year-to-pay-for-ai-chips-ft-reports-5086412",
-        "https://indianexpress.com/article/technology/artificial-intelligence/the-deepening-challenges-facing-ai-data-centre-companies-11006105/"
-      ]
     }
   ],
   "drops": [
+    {
+      "name": "SmolSwarm-9B",
+      "author": "Hugging Face",
+      "date": "2026-12-19",
+      "open_weight": true,
+      "source_url": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B",
+      "openrouter_id": null
+    },
     {
       "name": "INTELLECT-4 (284B/13B MoE)",
       "author": "Prime Intellect",
@@ -679,6 +675,42 @@
     }
   ],
   "pricing_moves": [
+    {
+      "model": "minimax/minimax-m3.1-flash",
+      "field": "prompt",
+      "from_usd_per_m": 0.075,
+      "to_usd_per_m": 0.15,
+      "window": "2026-12-19T17:40:57Z -> 2026-12-20T14:13:00Z",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "note": "Default price doubled (+100%); completion also moved $0.30 -> $0.60/M and cache_read $0.0075 -> $0.015/M. ModelRun ($0.09/M) and Venice ($0.0975/M) still undercut."
+    },
+    {
+      "model": "amazon/ergo-1.0",
+      "field": "prompt",
+      "from_usd_per_m": 0.78,
+      "to_usd_per_m": 1.0,
+      "window": "2026-12-19T17:40:57Z -> 2026-12-20T14:13:00Z",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "note": "Default price rose +28.2% to match Bedrock/Wafer/AkashML; completion also moved $2.34 -> $3.00/M. Chutes ($0.85/M) and Doubleword ($0.90/M) remain below default."
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "field": "completion",
+      "from_usd_per_m": 0.4,
+      "to_usd_per_m": 0.294,
+      "window": "2026-12-19T17:40:57Z -> 2026-12-20T14:13:00Z",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "note": "Default completion fell 26.5% (prompt $0.10 -> $0.098/M, matching DeepInfra's $0.098/$0.294/M endpoint; 61 total endpoints active)."
+    },
+    {
+      "model": "google/gemma-3-27b-it",
+      "field": "completion",
+      "from_usd_per_m": 0.16,
+      "to_usd_per_m": 0.45,
+      "window": "2026-12-19T17:40:57Z -> 2026-12-20T14:13:00Z",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "note": "Default completion jumped +181.3% (matching Parasail's $0.08/$0.45/M endpoint; cache_read added at $0.04/M). DeepInfra still lists $0.064/$0.128/M."
+    },
     {
       "model": "google/gemini-helium",
       "field": "launch price",
@@ -906,6 +938,14 @@
     }
   ],
   "hardware": [
+    {
+      "name": "Etched ASIC (OpenAI AI-authored Kimi-K3 MLA kernel, 97% roofline)",
+      "vendor": "Etched / OpenAI",
+      "kind": "ASIC",
+      "status": "announced",
+      "date": "2026-12-18",
+      "source_url": "https://openai.com/index/faster-inference-with-etched/"
+    },
     {
       "name": "8K NVIDIA B300 Cluster (Sharon AI Sydney, $400M Brookfield debt)",
       "vendor": "NVIDIA / Sharon AI",

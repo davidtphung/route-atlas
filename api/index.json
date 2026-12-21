@@ -1,6 +1,6 @@
 {
  "name": "route.davidtphung.com static API",
- "pulled_at": "2026-12-20T17:50:18Z",
+ "pulled_at": "2026-12-21T21:42:36Z",
  "base": "https://route.davidtphung.com/api/",
  "endpoints": {
   "models": "/api/models.json",
